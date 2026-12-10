@@ -1,0 +1,32 @@
+{
+  "name": "R29C-556-power-F623",
+  "kp": 9,
+  "ki_per_sample": 0.989990234375,
+  "sample_rate_hz": 5000000,
+  "registers": {
+    "18": 8304,
+    "19": 10000,
+    "1A": 35072,
+    "1B": 65208,
+    "1C": 0,
+    "1D": 128,
+    "1E": 545,
+    "1F": 15851,
+    "20": 1,
+    "11": 4,
+    "2C": 0,
+    "2D": 0,
+    "2E": 1
+  },
+  "gain_source": "R29C F619 PI gains at 5 MSPS",
+  "target_source": "Zotino command 0..10 V -> 0..40 mW. Compensate 20k load at CH1 only. No cable detector or 1 mW floor. UART digital target is unchanged.",
+  "abi": "A625",
+  "optimization_id": "F623",
+  "dac_revision": "D216",
+  "display_revision": "5031",
+  "ch1_calibration": {
+    "zero_code": 10,
+    "full_code": 102413,
+    "origin": "Nominal DC model, not measured: 470 ohm source, 20k shunt, 1M ADC input to ~2 V. Replace both codes after bench calibration."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "positive_zotino_codes": 32768,
+  "monotonic": true,
+  "nominal_max_error_uW": 0.837890625,
+  "nominal_max_positive_code_target_uW": 39999,
+  "open_simulated_target_uW": 157,
+  "actual_hardware_tested": false
+}

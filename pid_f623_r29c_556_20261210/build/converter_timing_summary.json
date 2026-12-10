@@ -1,0 +1,10 @@
+{
+  "adc_external_round_trip_budget_ns": 4.0,
+  "dac_external_skew_budget_ns": 2.0,
+  "external_board_delays_measured": false,
+  "adc2_read_margin_ns": 29.988000000000003,
+  "dac1": {"setup_margin_ns": 8.899999999999999, "hold_margin_ns": 50.317, "wrt_clk_margin_ns": 9.868, "pulse_margin_ns": 8.348999999999998},
+  "dac2": {"setup_margin_ns": 8.723000000000003, "hold_margin_ns": 49.34, "wrt_clk_margin_ns": 9.290000000000003, "pulse_margin_ns": 7.790000000000003},
+  "adc_setup_slack_ns": 0.871, "adc_hold_slack_ns": 4.682,
+  "passed": true
+}
