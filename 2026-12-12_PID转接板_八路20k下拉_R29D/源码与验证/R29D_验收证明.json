@@ -1,0 +1,1156 @@
+{
+  "version": "R29D",
+  "filesSha256": {
+    "01_R29D_制板Gerber.zip": "a037bc100a265ee4864f23c71cfbe897cdbda5a1ac79921bdcfbb1bfb79baa2c",
+    "02_R29D_BOM_顶面79件.xlsx": "1cec362013811407d625cebf41ff44590060b86910bf856354aca62be93e44da",
+    "03_R29D_CPL_顶面79件.xlsx": "4440bfba80be240d269b908965c77c2629cf9358c047e8eb981ad05c1f6af539",
+    "04_R29D_装配图.pdf": "3efbbab2950c75449141c803f6c82d39d4bb2d6568c2e1ed52ec4f3b0a15bf8b",
+    "05_R29D_订单说明.txt": "605118efcc34d3d137dda621be61b2d60d6eae0dbe7c3b43cd47edec7e901ff4",
+    "源码与验证/Top_carrier_R29D.epro2": "2f061d78af7ed2e8682d22d52eec13b278c7efad103b0c15e9ce67e35127c2ac",
+    "源码与验证/R29D_下单DFM.xlsx": "04b20c6ba91bff7face15f0cce67e8b1fb297857da2d24eebacab030a4841ac4"
+  },
+  "nativeDRC": {
+    "source": {
+      "archiveSha256": "2f061d78af7ed2e8682d22d52eec13b278c7efad103b0c15e9ce67e35127c2ac",
+      "pcbSha256": "bc57b4fc60a7a98f5e83c444910c6c4bc8325fe3bae81c1ab4f75444e595b40a"
+    },
+    "result": {
+      "doc": {
+        "documentType": 3,
+        "uuid": "5edec88032f05a91bf11d5193ceeb7e3",
+        "tabId": "5edec88032f05a91bf11d5193ceeb7e3@148563893871e2151b1dd5b1f1f7a0dfd95f6772d1603247b99a0e2d26761854",
+        "parentProjectUuid": "148563893871e2151b1dd5b1f1f7a0dfd95f6772d1603247b99a0e2d26761854"
+      },
+      "title": "Top_carrier_R29D",
+      "rule": "用户自定义配置",
+      "drc": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1797070589463,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "strictPassed": true
+    }
+  },
+  "nativeDFM": {
+    "source": {
+      "archiveSha256": "2f061d78af7ed2e8682d22d52eec13b278c7efad103b0c15e9ce67e35127c2ac",
+      "pcbSha256": "bc57b4fc60a7a98f5e83c444910c6c4bc8325fe3bae81c1ab4f75444e595b40a"
+    },
+    "result": {
+      "doc": {
+        "documentType": 3,
+        "uuid": "5edec88032f05a91bf11d5193ceeb7e3",
+        "tabId": "5edec88032f05a91bf11d5193ceeb7e3@148563893871e2151b1dd5b1f1f7a0dfd95f6772d1603247b99a0e2d26761854",
+        "parentProjectUuid": "148563893871e2151b1dd5b1f1f7a0dfd95f6772d1603247b99a0e2d26761854"
+      },
+      "native": {
+        "result": {
+          "timestamp": 1797070605323,
+          "results": [
+            {
+              "number": 1,
+              "item": "板材类型",
+              "actualValue": "FR4",
+              "standardValue": "FR4 / HDI板 / 高频板 / 铝基板 / 铜基板",
+              "result": "success",
+              "description": "板子使用的基材类型(如 FR-4、铝基板、高频板)"
+            },
+            {
+              "number": 2,
+              "item": "层数",
+              "actualValue": "6层",
+              "standardValue": "1-64层",
+              "result": "success",
+              "description": "板子铜层的层数(单层、双层、四层等)"
+            },
+            {
+              "number": 3,
+              "item": "纵横尺寸",
+              "actualValue": "128.86x93.31mm",
+              "standardValue": "3x3 - 656x586mm",
+              "result": "success",
+              "description": "板子纵向的最大距离和横向的最大距离"
+            },
+            {
+              "number": 4,
+              "item": "板厚",
+              "actualValue": "1.6mm",
+              "standardValue": "0.4-4.8mm",
+              "result": "success",
+              "description": "板子成品的总厚度"
+            },
+            {
+              "number": 5,
+              "item": "外层铜厚",
+              "actualValue": "1oz",
+              "standardValue": "（1oz，2oz）",
+              "result": "success",
+              "violations": [],
+              "description": "板子最外层铜皮的厚度"
+            },
+            {
+              "number": 6,
+              "item": "内层铜厚",
+              "actualValue": "0.5oz",
+              "standardValue": "0.5oz / 1oz / 2oz",
+              "result": "success",
+              "description": "多层板内部铜层的厚度"
+            },
+            {
+              "number": 7,
+              "item": "过孔类型",
+              "actualValue": "通孔 101",
+              "standardValue": "仅通孔",
+              "result": "success",
+              "violations": [],
+              "description": "过孔的导通方式(通孔、盲孔、埋孔)"
+            },
+            {
+              "number": 8,
+              "item": "钻孔直径",
+              "actualValue": "0.300-1.700mm",
+              "standardValue": "0.15-6.3mm (6层板)",
+              "result": "success",
+              "violations": [],
+              "description": "过孔和焊盘上钻孔的直径"
+            },
+            {
+              "number": 9,
+              "item": "过孔/焊盘外径",
+              "actualValue": "最小0.498mm",
+              "standardValue": "最小0.25mm",
+              "result": "success",
+              "violations": [],
+              "description": "过孔和焊盘外围铜圈的直径"
+            },
+            {
+              "number": 10,
+              "item": "有铜槽孔",
+              "actualValue": "无槽孔",
+              "standardValue": "最小槽宽0.35mm, 槽长0.7mm",
+              "result": "success",
+              "violations": [],
+              "description": "内壁有铜镀层的长条形槽孔"
+            },
+            {
+              "number": 11,
+              "item": "无铜槽孔",
+              "actualValue": "无槽孔",
+              "standardValue": "最小槽宽1mm",
+              "result": "success",
+              "violations": [],
+              "description": "内壁无铜镀层的长条形开槽"
+            },
+            {
+              "number": 12,
+              "item": "最小线宽",
+              "actualValue": "最小0.180mm",
+              "standardValue": "最小0.09mm (多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "板上走线的最细宽度"
+            },
+            {
+              "number": 13,
+              "item": "最小线距",
+              "actualValue": "线对线0.200mm",
+              "standardValue": "最小0.09mm (多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "相邻走线之间的最短间距"
+            },
+            {
+              "number": 14,
+              "item": "焊盘/过孔到线间距",
+              "actualValue": "最小0.200mm",
+              "standardValue": "最小0.1mm",
+              "result": "success",
+              "violations": [],
+              "description": "焊盘、过孔与相邻走线之间的间距"
+            },
+            {
+              "number": 15,
+              "item": "有铜插件焊盘焊环",
+              "actualValue": "最小0.300mm",
+              "standardValue": "建议≥0.2 / 极限0.15mm(多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "直插元件焊盘外围的铜环宽度(该层有铜连接)"
+            },
+            {
+              "number": 16,
+              "item": "无铜插件焊盘焊环",
+              "actualValue": "无无铜插件焊盘",
+              "standardValue": "建议≥0.45mm",
+              "result": "success",
+              "violations": [],
+              "description": "直插元件焊盘外围的铜环宽度(该层无铜/隔离)"
+            },
+            {
+              "number": 17,
+              "item": "BGA焊盘",
+              "actualValue": "无BGA焊盘",
+              "standardValue": "直径≥0.2 / 到线≥0.09mm(多层板,仅限沉金工艺)",
+              "result": "success",
+              "violations": [],
+              "description": "BGA 芯片底部锡球焊盘的直径"
+            },
+            {
+              "number": 18,
+              "item": "丝印字符",
+              "actualValue": "检查87个字符,最小高度0.900/粗细0.160mm",
+              "standardValue": "高度≥0.8mm, 粗细≥0.15mm",
+              "result": "success",
+              "violations": [],
+              "description": "板上的丝印文字与符号(白油字符)"
+            }
+          ],
+          "passed": true,
+          "errorCount": 0,
+          "warningCount": 0
+        },
+        "meta": [
+          {
+            "label": "板材",
+            "value": "FR4"
+          },
+          {
+            "label": "板厚",
+            "value": "1.6mm"
+          }
+        ]
+      },
+      "messages": [
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "嘉立创 PCB DFM 检查开始... (板材: FR4, 板厚: 1.6mm)",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "1. 板材类型：通过",
+          "info"
+        ],
+        [
+          "2. 层数：通过",
+          "info"
+        ],
+        [
+          "3. 纵横尺寸：通过",
+          "info"
+        ],
+        [
+          "4. 板厚：通过",
+          "info"
+        ],
+        [
+          "5. 外层铜厚：通过",
+          "info"
+        ],
+        [
+          "6. 内层铜厚：通过",
+          "info"
+        ],
+        [
+          "7. 过孔类型：通过",
+          "info"
+        ],
+        [
+          "8. 钻孔直径：通过",
+          "info"
+        ],
+        [
+          "9. 过孔/焊盘外径：通过",
+          "info"
+        ],
+        [
+          "10. 有铜槽孔：通过",
+          "info"
+        ],
+        [
+          "11. 无铜槽孔：通过",
+          "info"
+        ],
+        [
+          "12. 最小线宽：通过",
+          "info"
+        ],
+        [
+          "13. 最小线距：通过",
+          "info"
+        ],
+        [
+          "14. 焊盘/过孔到线间距：通过",
+          "info"
+        ],
+        [
+          "15. 有铜插件焊盘焊环：通过",
+          "info"
+        ],
+        [
+          "16. 无铜插件焊盘焊环：通过",
+          "info"
+        ],
+        [
+          "17. BGA焊盘：通过",
+          "info"
+        ],
+        [
+          "18. 丝印字符：通过",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "检查完成！通过：18/18",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "提示：点击坐标可定位到对应元素",
+          "info"
+        ],
+        [
+          "PCB DFM 报告已导出：PCB_DFM_Report_2026-12-12.xlsx",
+          "info"
+        ]
+      ],
+      "complete": true
+    },
+    "officialExport": "PCB_DFM_Report_2026-12-12.xlsx"
+  },
+  "copperReadback": {
+    "gerberSha256": "a037bc100a265ee4864f23c71cfbe897cdbda5a1ac79921bdcfbb1bfb79baa2c",
+    "verifiedAgainstR29C": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+    "originalTopPlacementsUnchanged": 71,
+    "topSMT": 66,
+    "topThroughHole": 13,
+    "bottomFactory": 0,
+    "adc2Shunts": 8,
+    "newPart": "C4328",
+    "pins": 409,
+    "sameExistingNets": 395,
+    "layers": 6,
+    "viaCount": 101,
+    "unplatedHoles": 10,
+    "pasteOpeningsAtSmdCenters": 132,
+    "nets": 153,
+    "copperGroups": 153,
+    "opens": [],
+    "shorts": []
+  },
+  "smtCheck": {
+    "verified": true,
+    "gerberName": "R29D_制板Gerber.zip",
+    "gerberSha256": "a037bc100a265ee4864f23c71cfbe897cdbda5a1ac79921bdcfbb1bfb79baa2c",
+    "actualR29DGerber": true,
+    "officialPackageUuidSource": "https://lceda.cn/api/products/getPackageUuidByCodes",
+    "officialFootprintSource": "https://lceda.cn/api/components/searchByUuids",
+    "catalogAttribution": "嘉立创EDA/EasyEDA官方库",
+    "catalogHomePages": [
+      "https://lceda.cn/",
+      "https://easyeda.com/"
+    ],
+    "rotationConventionSource": "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly",
+    "boms": 12,
+    "topPlacements": 79,
+    "maxCenterOrPadPositionErrorMm": 1.6407315411711629e-06,
+    "roundedErrorMm": 0.0,
+    "sma": {
+      "code": "C914554",
+      "modelId": "3ae673385cb44f72a815ba1b27bf21bb",
+      "atZero": "+Y",
+      "at90Degrees": "-X"
+    },
+    "officialPreviewModels": {
+      "C914554": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/3ae673385cb44f72a815ba1b27bf21bb",
+        "modelSha256": "cbf636efcf452c595d92c3f284247ec22932d376deab2914a7f623bd9c057aea",
+        "vertices": 7424,
+        "libraryRotation": "0,0,180",
+        "cplRotation": 90
+      },
+      "C42372517": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/7cbee04e8a9342518e2b5effd8f02660",
+        "modelSha256": "0eba1401c6a6fd0c250519d7c9a837e1b77c78a323cc08faa3413a46c101baad",
+        "vertices": 1819,
+        "libraryRotation": "0,0,0",
+        "cplRotation": 90
+      },
+      "C2894979": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/e1763f62a0104123be23b6a4f10cdd7e",
+        "modelSha256": "a6519d569bf9120399c33cfbf6f388aae593da6f4d676e39185053f93b936193",
+        "vertices": 1588,
+        "libraryRotation": "0,0,0",
+        "cplRotation": 90
+      }
+    },
+    "C54620420HasOfficial3DModel": false,
+    "verifiedPlacements": [
+      {
+        "designator": "C_ADC1_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.1054863242426559e-06
+      },
+      {
+        "designator": "C_DAC_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 3.1240997831442806e-07
+      },
+      {
+        "designator": "C_AD7606_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.6568547175425996e-08
+      },
+      {
+        "designator": "R_ADC1_OEB_PU",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.3601472208767716e-07
+      },
+      {
+        "designator": "R_ADC1_PDN_PU",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.3416587715074783e-07
+      },
+      {
+        "designator": "R_ADC1_CLK_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.4217243046383888e-06
+      },
+      {
+        "designator": "R_DAC_CLK1_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.277309879454235e-07
+      },
+      {
+        "designator": "R_DAC_WRT1_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.571355205594305e-07
+      },
+      {
+        "designator": "R_DAC_CLK2_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 6.859300269201055e-07
+      },
+      {
+        "designator": "R_DAC_WRT2_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 7.088018019600342e-07
+      },
+      {
+        "designator": "C_ADC1_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.0429285685459107e-06
+      },
+      {
+        "designator": "C_DAC_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 2.5632011610337275e-07
+      },
+      {
+        "designator": "C_AD7606_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 2.0396078348461255e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS0",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.920365878928195e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS1",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.161395157766969e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_CONVST",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.124322015464516e-06
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS2",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.408327104493132e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_WR_N",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 9.178779911001428e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_RESET",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 8.450443826238407e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_RD_N_SCLK",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 9.035485518776987e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_CS_N",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 8.89999994201849e-07
+      },
+      {
+        "designator": "R_DAC_P1_DB0",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856142672083e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB3",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856142672083e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB4",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB5",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB6",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB7",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB8",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB9",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB10",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB11",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB12",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB13",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_CLK1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_WRT1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB0",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB3",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 4.976946884431148e-07
+      },
+      {
+        "designator": "R_DAC_P2_DB4",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB5",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB6",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.144901744022219e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB7",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856107682285e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB8",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.144901744022219e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB9",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856107682285e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB10",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB11",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB12",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB13",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_CLK2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_WRT2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_ADC1_CLK_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_AD7606_CONVST_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2165524665426424e-07
+      },
+      {
+        "designator": "R_AD7606_WR_N_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 8.881441336095638e-07
+      },
+      {
+        "designator": "R_AD7606_RD_N_SCLK_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.403702481811691e-07
+      },
+      {
+        "designator": "R_AD7606_CS_N_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.403702481811691e-07
+      },
+      {
+        "designator": "J_ADC1_SIG",
+        "code": "C42372517",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.161395273405449e-07
+      },
+      {
+        "designator": "J_DAC_P1",
+        "code": "C2894979",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2806248513552633e-06
+      },
+      {
+        "designator": "J_ADC2_DIG_2x13",
+        "code": "C2897414",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.720169565921669e-07
+      },
+      {
+        "designator": "J_ADC2_DIG_1x13",
+        "code": "C54620420",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.7201694515163557e-07
+      },
+      {
+        "designator": "J_ADC2_ANA",
+        "code": "C2897413",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 7.169379466892188e-07
+      },
+      {
+        "designator": "J_ADC2_CH1",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2336936422479619e-06
+      },
+      {
+        "designator": "J_ADC2_CH2",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.4144963797765213e-06
+      },
+      {
+        "designator": "J_ADC2_CH3",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.3329666176900516e-06
+      },
+      {
+        "designator": "J_ADC2_CH4",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2894960264958144e-06
+      },
+      {
+        "designator": "J_ADC2_CH5",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.4720054364821937e-06
+      },
+      {
+        "designator": "J_ADC2_CH6",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2083045997335367e-06
+      },
+      {
+        "designator": "J_ADC2_CH7",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.6407315411711629e-06
+      },
+      {
+        "designator": "J_ADC2_CH8",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.18000000082219e-06
+      },
+      {
+        "designator": "R_CH1_RPD",
+        "code": "C4328",
+        "rotationDegrees": 270,
+        "maxCenterOrPadPositionErrorMm": 5.597320797916555e-07
+      },
+      {
+        "designator": "R_CH2_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1108555243019254e-06
+      },
+      {
+        "designator": "R_CH3_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 4.2755116742017687e-07
+      },
+      {
+        "designator": "R_CH4_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 4.6957427440715914e-07
+      },
+      {
+        "designator": "R_CH5_RPD",
+        "code": "C4328",
+        "rotationDegrees": 270,
+        "maxCenterOrPadPositionErrorMm": 4.4598206514593864e-07
+      },
+      {
+        "designator": "R_CH6_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 6.303173835452541e-07
+      },
+      {
+        "designator": "R_CH7_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 7.32393331619774e-07
+      },
+      {
+        "designator": "R_CH8_RPD",
+        "code": "C4328",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 6.841052572895218e-07
+      }
+    ]
+  },
+  "catalog": "https://jlcpcb.com/partdetail/4735-0805W8F2002T5E/C4328",
+  "smtQuery": {
+    "source": "https://www.jlc-smt.com/api/smtComponentOrder/componentSearchController/selectPasteComponentList",
+    "date": "2026-12-12T17:46:40.793568+08:00",
+    "parts": [
+      {
+        "code": "C14663",
+        "success": true,
+        "requiredPerBoard": 3,
+        "serverDate": "Sat, 12 Dec 2026 09:46:37 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 15331,
+        "componentBrand": "YAGEO(国巨)",
+        "componentModel": "CC0603KRX7R9BB104",
+        "stockNum": 35763354,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0196,
+        "componentSpecification": "0603",
+        "paramTextAll": "容值:100nF,精度:±10%,额定电压:50V,温度系数:X7R",
+        "encapsulationNumber": 4000
+      },
+      {
+        "code": "C25804",
+        "success": true,
+        "requiredPerBoard": 7,
+        "serverDate": "Sat, 12 Dec 2026 09:46:39 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 26547,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF1002T5E",
+        "stockNum": 45882637,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0069,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:10000Ω,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C15849",
+        "success": true,
+        "requiredPerBoard": 3,
+        "serverDate": "Sat, 12 Dec 2026 09:42:20 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 16531,
+        "componentBrand": "SAMSUNG(三星)",
+        "componentModel": "CL10A105KB8NNNC",
+        "stockNum": 15091600,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0308,
+        "componentSpecification": "0603",
+        "paramTextAll": "容值:1uF,精度:±10%,额定电压:50V,温度系数:X5R",
+        "encapsulationNumber": 4000
+      },
+      {
+        "code": "C31850",
+        "success": true,
+        "requiredPerBoard": 8,
+        "serverDate": "Sat, 12 Dec 2026 09:42:22 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 32812,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF2202T5E",
+        "stockNum": 1628601,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0097,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:22000Ω,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C23140",
+        "success": true,
+        "requiredPerBoard": 37,
+        "serverDate": "Sat, 12 Dec 2026 09:42:24 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 23867,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF330JT5E",
+        "stockNum": 3874003,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0072,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:33000mΩ,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C42372517",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Sat, 12 Dec 2026 09:42:28 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 44255758,
+        "componentBrand": "hanxia(韩下)",
+        "componentModel": "HX PZ2.54-2x9P ZZ",
+        "stockNum": 2714,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 0.502,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插针结构:2x9P,间距:2.54mm,行距:2.54mm,圆针/方针:方针,安装方式:直插,排数:双排,总PIN位数:18P,额定电流:3A,额定电压:1000V,配合针长度:6mm,塑高:2.5mm,端接针长度:3mm,触头材质:铜合金,触头镀层:金,工作温度:-40℃~+105℃,颜色:黑色,附加特征:-",
+        "encapsulationNumber": 500
+      },
+      {
+        "code": "C2894979",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Sat, 12 Dec 2026 09:42:30 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3132655,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PZ254-2-18-Z-8.5",
+        "stockNum": 1483,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 1.59,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插针结构:2x18P,间距:2.54mm,行距:2.54mm,圆针/方针:方针,安装方式:直插,安装方式:直插,排数:双排,总PIN位数:36,总PIN位数:36P,额定电流:3A,额定电压:-,配合针长度:6mm,塑高:2.5mm,端接针长度:3mm,触头材质:黄铜,工作温度:-40℃~+105℃,颜色:黑色",
+        "encapsulationNumber": 500
+      },
+      {
+        "code": "C2897414",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Sat, 12 Dec 2026 09:42:35 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3142419,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PM254-2-13-Z-8.5",
+        "stockNum": 10836,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 1.55,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:2x13P,间距:2.54mm,行距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:双排,总孔位数:26,总孔位数:26P,额定电流:3A,额定电压:-,插孔方向:顶部,塑高:8.5mm,触头材质:铜合金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 96
+      },
+      {
+        "code": "C54620420",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Sat, 12 Dec 2026 09:42:35 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 58020344,
+        "componentBrand": "HMTCONN(华明通)",
+        "componentModel": "HMT-PM254-1*13Z-H85",
+        "stockNum": 235,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 0.658,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:1x13P,间距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:单排,总孔位数:13P,额定电流:3A,插孔方向:顶部,塑高:8.5mm,触头材质:黄铜,触头镀层:金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 240
+      },
+      {
+        "code": "C2897413",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Sat, 12 Dec 2026 09:42:38 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3142418,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PM254-2-12-Z-8.5",
+        "stockNum": 26809,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 1.54,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:2x12P,间距:2.54mm,行距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:双排,总孔位数:24,总孔位数:24P,额定电流:3A,额定电压:-,插孔方向:顶部,塑高:8.5mm,触头材质:铜合金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 96
+      },
+      {
+        "code": "C914554",
+        "success": true,
+        "requiredPerBoard": 8,
+        "serverDate": "Sat, 12 Dec 2026 09:42:39 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 985455,
+        "componentBrand": "DreamLNK(骏晔科技)",
+        "componentModel": "SMA-KWE902",
+        "stockNum": 1876,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 3.4,
+        "componentSpecification": "插件",
+        "paramTextAll": "连接器类型:板端,接口类型:内孔,端口数量:1,接口直径:5.35mm,接口长度/高度:-,频率:6GHz,射频系列:SMA,阻抗:50Ω,样式:弯头,工作温度:-55℃~+125℃",
+        "encapsulationNumber": 100
+      },
+      {
+        "code": "C4328",
+        "success": true,
+        "requiredPerBoard": 8,
+        "serverDate": "Sat, 12 Dec 2026 09:42:40 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 4735,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0805W8F2002T5E",
+        "stockNum": 1769314,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0104,
+        "componentSpecification": "0805",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:20000Ω,精度:±1%,功率:0.125W,工作电压:150V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      }
+    ]
+  }
+}
