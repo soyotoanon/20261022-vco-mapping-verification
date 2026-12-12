@@ -1,0 +1,3421 @@
+{
+  "files": {
+    "01_第1步传PCB制板_PID转接板_6层Gerber.zip": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+    "02_第2步传SMT物料表BOM_仅顶面71件.xlsx": "f2840d1a4bfde862d48a447074184341e7b543cba793a2eb16079cc80e8100f1",
+    "03_第3步传SMT坐标表CPL_仅顶面71件.xlsx": "90c826f20afa99e0212d3a64f145111518dbf2ee65ce2e2280d0d50127c3effd",
+    "04_收货自焊参考_正反面装配与J2J3焊接图.pdf": "f2fe0d8a4ac59ad7003418c48b7360c22a42e63ac0e83722a357b6826a956e9c",
+    "05_下单选项核对_制板与贴片参数说明.txt": "dde68d62eb02e3e74cc79b253258f72ce6d360fe6f9102304fff7c15aea591cf",
+    "源码与验证留档/Top_carrier_R29C.epro2": "0686c535efdc20e21a99bfa0eaadba83114160ec612f4a5066afa3368c605f4c",
+    "源码与验证留档/嘉立创DFM检查报告_仅供留档勿传SMT.xlsx": "9f687c525ab84af5b39c066ab56dd27c09147500d7b52401d18a6d924a1f069e"
+  },
+  "nativeDRC": {
+    "source": {
+      "archiveSha256": "0686c535efdc20e21a99bfa0eaadba83114160ec612f4a5066afa3368c605f4c",
+      "pcbSha256": "ae2a368792c1eced33802afd56f58271de6d52a26868fcda96a428d49ff5752b"
+    },
+    "result": {
+      "doc": {
+        "documentType": 3,
+        "uuid": "3d23a8d77e375c46af2e544a5cde75a7",
+        "tabId": "3d23a8d77e375c46af2e544a5cde75a7@c4248835387e8987bb102928bcdb9f2c8e17b0bd484675ad14570f9fd6add253",
+        "parentProjectUuid": "c4248835387e8987bb102928bcdb9f2c8e17b0bd484675ad14570f9fd6add253"
+      },
+      "title": "Top_carrier_R29C",
+      "rule": "用户自定义配置",
+      "drc": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0,
+        "violations": [],
+        "checkedAt": 1795510119810,
+        "groups": [
+          {
+            "name": "Clearance Error",
+            "count": 0
+          },
+          {
+            "name": "Clearance Error in the same footprint",
+            "count": 0
+          },
+          {
+            "name": "Physical Error",
+            "count": 0
+          },
+          {
+            "name": "Differential Pair Error",
+            "count": 0
+          },
+          {
+            "name": "Connection Error",
+            "count": 0
+          },
+          {
+            "name": "Netlist Error",
+            "count": 0
+          },
+          {
+            "name": "Creepage Error",
+            "count": 0
+          }
+        ]
+      },
+      "strictPassed": true
+    }
+  },
+  "nativeDFM": {
+    "source": {
+      "archiveSha256": "0686c535efdc20e21a99bfa0eaadba83114160ec612f4a5066afa3368c605f4c",
+      "pcbSha256": "ae2a368792c1eced33802afd56f58271de6d52a26868fcda96a428d49ff5752b"
+    },
+    "result": {
+      "doc": {
+        "documentType": 3,
+        "uuid": "3d23a8d77e375c46af2e544a5cde75a7",
+        "tabId": "3d23a8d77e375c46af2e544a5cde75a7@c4248835387e8987bb102928bcdb9f2c8e17b0bd484675ad14570f9fd6add253",
+        "parentProjectUuid": "c4248835387e8987bb102928bcdb9f2c8e17b0bd484675ad14570f9fd6add253"
+      },
+      "native": {
+        "result": {
+          "timestamp": 1795510132840,
+          "results": [
+            {
+              "number": 1,
+              "item": "板材类型",
+              "actualValue": "FR4",
+              "standardValue": "FR4 / HDI板 / 高频板 / 铝基板 / 铜基板",
+              "result": "success",
+              "description": "板子使用的基材类型(如 FR-4、铝基板、高频板)"
+            },
+            {
+              "number": 2,
+              "item": "层数",
+              "actualValue": "6层",
+              "standardValue": "1-64层",
+              "result": "success",
+              "description": "板子铜层的层数(单层、双层、四层等)"
+            },
+            {
+              "number": 3,
+              "item": "纵横尺寸",
+              "actualValue": "128.86x93.31mm",
+              "standardValue": "3x3 - 656x586mm",
+              "result": "success",
+              "description": "板子纵向的最大距离和横向的最大距离"
+            },
+            {
+              "number": 4,
+              "item": "板厚",
+              "actualValue": "1.6mm",
+              "standardValue": "0.4-4.8mm",
+              "result": "success",
+              "description": "板子成品的总厚度"
+            },
+            {
+              "number": 5,
+              "item": "外层铜厚",
+              "actualValue": "1oz",
+              "standardValue": "（1oz，2oz）",
+              "result": "success",
+              "violations": [],
+              "description": "板子最外层铜皮的厚度"
+            },
+            {
+              "number": 6,
+              "item": "内层铜厚",
+              "actualValue": "0.5oz",
+              "standardValue": "0.5oz / 1oz / 2oz",
+              "result": "success",
+              "description": "多层板内部铜层的厚度"
+            },
+            {
+              "number": 7,
+              "item": "过孔类型",
+              "actualValue": "通孔 99",
+              "standardValue": "仅通孔",
+              "result": "success",
+              "violations": [],
+              "description": "过孔的导通方式(通孔、盲孔、埋孔)"
+            },
+            {
+              "number": 8,
+              "item": "钻孔直径",
+              "actualValue": "0.300-1.700mm",
+              "standardValue": "0.15-6.3mm (6层板)",
+              "result": "success",
+              "violations": [],
+              "description": "过孔和焊盘上钻孔的直径"
+            },
+            {
+              "number": 9,
+              "item": "过孔/焊盘外径",
+              "actualValue": "最小0.498mm",
+              "standardValue": "最小0.25mm",
+              "result": "success",
+              "violations": [],
+              "description": "过孔和焊盘外围铜圈的直径"
+            },
+            {
+              "number": 10,
+              "item": "有铜槽孔",
+              "actualValue": "无槽孔",
+              "standardValue": "最小槽宽0.35mm, 槽长0.7mm",
+              "result": "success",
+              "violations": [],
+              "description": "内壁有铜镀层的长条形槽孔"
+            },
+            {
+              "number": 11,
+              "item": "无铜槽孔",
+              "actualValue": "无槽孔",
+              "standardValue": "最小槽宽1mm",
+              "result": "success",
+              "violations": [],
+              "description": "内壁无铜镀层的长条形开槽"
+            },
+            {
+              "number": 12,
+              "item": "最小线宽",
+              "actualValue": "最小0.180mm",
+              "standardValue": "最小0.09mm (多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "板上走线的最细宽度"
+            },
+            {
+              "number": 13,
+              "item": "最小线距",
+              "actualValue": "线对线0.200mm",
+              "standardValue": "最小0.09mm (多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "相邻走线之间的最短间距"
+            },
+            {
+              "number": 14,
+              "item": "焊盘/过孔到线间距",
+              "actualValue": "最小0.200mm",
+              "standardValue": "最小0.1mm",
+              "result": "success",
+              "violations": [],
+              "description": "焊盘、过孔与相邻走线之间的间距"
+            },
+            {
+              "number": 15,
+              "item": "有铜插件焊盘焊环",
+              "actualValue": "最小0.300mm",
+              "standardValue": "建议≥0.2 / 极限0.15mm(多层板)",
+              "result": "success",
+              "violations": [],
+              "description": "直插元件焊盘外围的铜环宽度(该层有铜连接)"
+            },
+            {
+              "number": 16,
+              "item": "无铜插件焊盘焊环",
+              "actualValue": "无无铜插件焊盘",
+              "standardValue": "建议≥0.45mm",
+              "result": "success",
+              "violations": [],
+              "description": "直插元件焊盘外围的铜环宽度(该层无铜/隔离)"
+            },
+            {
+              "number": 17,
+              "item": "BGA焊盘",
+              "actualValue": "无BGA焊盘",
+              "standardValue": "直径≥0.2 / 到线≥0.09mm(多层板,仅限沉金工艺)",
+              "result": "success",
+              "violations": [],
+              "description": "BGA 芯片底部锡球焊盘的直径"
+            },
+            {
+              "number": 18,
+              "item": "丝印字符",
+              "actualValue": "检查80个字符,最小高度0.900/粗细0.160mm",
+              "standardValue": "高度≥0.8mm, 粗细≥0.15mm",
+              "result": "success",
+              "violations": [],
+              "description": "板上的丝印文字与符号(白油字符)"
+            }
+          ],
+          "passed": true,
+          "errorCount": 0,
+          "warningCount": 0
+        },
+        "meta": [
+          {
+            "label": "板材",
+            "value": "FR4"
+          },
+          {
+            "label": "板厚",
+            "value": "1.6mm"
+          }
+        ]
+      },
+      "messages": [
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "嘉立创 PCB DFM 检查开始... (板材: FR4, 板厚: 1.6mm)",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "1. 板材类型：通过",
+          "info"
+        ],
+        [
+          "2. 层数：通过",
+          "info"
+        ],
+        [
+          "3. 纵横尺寸：通过",
+          "info"
+        ],
+        [
+          "4. 板厚：通过",
+          "info"
+        ],
+        [
+          "5. 外层铜厚：通过",
+          "info"
+        ],
+        [
+          "6. 内层铜厚：通过",
+          "info"
+        ],
+        [
+          "7. 过孔类型：通过",
+          "info"
+        ],
+        [
+          "8. 钻孔直径：通过",
+          "info"
+        ],
+        [
+          "9. 过孔/焊盘外径：通过",
+          "info"
+        ],
+        [
+          "10. 有铜槽孔：通过",
+          "info"
+        ],
+        [
+          "11. 无铜槽孔：通过",
+          "info"
+        ],
+        [
+          "12. 最小线宽：通过",
+          "info"
+        ],
+        [
+          "13. 最小线距：通过",
+          "info"
+        ],
+        [
+          "14. 焊盘/过孔到线间距：通过",
+          "info"
+        ],
+        [
+          "15. 有铜插件焊盘焊环：通过",
+          "info"
+        ],
+        [
+          "16. 无铜插件焊盘焊环：通过",
+          "info"
+        ],
+        [
+          "17. BGA焊盘：通过",
+          "info"
+        ],
+        [
+          "18. 丝印字符：通过",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "检查完成！通过：18/18",
+          "info"
+        ],
+        [
+          "==========================================",
+          "info"
+        ],
+        [
+          "提示：点击坐标可定位到对应元素",
+          "info"
+        ],
+        [
+          "PCB DFM 报告已导出：PCB_DFM_Report_2026-11-24.xlsx",
+          "info"
+        ]
+      ],
+      "complete": true
+    },
+    "officialExport": "PCB_DFM_Report_2026-11-24.xlsx"
+  },
+  "gerberReadback": {
+    "gerberSha256": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+    "method": "Direct ZIP FlyingProbeTesting.json readback",
+    "schematicSha256": "4ae17aacb926eb73df64e12403e680f0c71ddb3cb18957963376041c076de6c3",
+    "xdcSha256": "ee1bb1e6c79db899d6ce5548e54c03a2ff12bbdefeee895e3f853206639c90f1",
+    "allocationSha256": "5ef313e4bd119ac2cb6c9e42dfc10e57b549936d15dfc534cd75bcb306bfef6d",
+    "physicalPhotoSha256": "0dfc14a991910b3a91004ca04acbf8302a08c1718162b5b925ff8b2bf0e30f18",
+    "dxfGeometrySha256": "74a205d501ae53284006650887904ce8cb7ff6f96b30b399953ae4a5b40209ab",
+    "dxfTransform": "X=X_dxf+4, Y=Y_dxf-100 mm",
+    "orientationEvidence": "Target board photo J3 edge labels F15, F13, E14 are V2.1 odd pins 1, 3, 5. V1.9 DXF is the coordinate grid; its inner square-pin artwork differs.",
+    "xyChecks": 112,
+    "maximumPositionDeltaMM": 4.5098789352952916e-05,
+    "anchorPads": {
+      "J_J2_RISER_55": {
+        "xyMM": [
+          13.620501079999999,
+          -10.28020042
+        ],
+        "net": "GND",
+        "connectedPadCount": 84
+      },
+      "J_J2_RISER_56": {
+        "xyMM": [
+          13.620501079999999,
+          -12.820200419999999
+        ],
+        "net": "NET_1",
+        "connectedPadCount": 16
+      },
+      "J_J2_RISER_54": {
+        "xyMM": [
+          16.16050108,
+          -12.820200419999999
+        ],
+        "net": "+3V3_LOGIC",
+        "connectedPadCount": 7
+      },
+      "J_J3_RISER_55": {
+        "xyMM": [
+          82.32490012,
+          -96.16169998
+        ],
+        "net": "GND",
+        "connectedPadCount": 84
+      },
+      "J_J3_RISER_53": {
+        "xyMM": [
+          79.78490011999999,
+          -96.16169998
+        ],
+        "net": "GND",
+        "connectedPadCount": 84
+      },
+      "J_J3_RISER_56": {
+        "xyMM": [
+          82.32490012,
+          -93.62169998
+        ],
+        "net": "NET_1",
+        "connectedPadCount": 16
+      },
+      "J_J3_RISER_54": {
+        "xyMM": [
+          79.78490011999999,
+          -93.62169998
+        ],
+        "net": "NET_90",
+        "connectedPadCount": 1
+      },
+      "J_J3_RISER_1": {
+        "xyMM": [
+          13.744900119999999,
+          -96.16169998
+        ],
+        "net": "NET_61",
+        "connectedPadCount": 1
+      }
+    },
+    "j2XdcChecks": [
+      {
+        "pin": "J_J2_RISER_3",
+        "fpgaBall": "R17",
+        "rtlPort": "adc_d[0]",
+        "xyMM": [
+          79.66050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D0",
+        "connectedPads": [
+          "J_ADC1_SIG_3"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_4",
+        "fpgaBall": "J16",
+        "rtlPort": "adc_d[1]",
+        "xyMM": [
+          79.66050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D1",
+        "connectedPads": [
+          "J_ADC1_SIG_4"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_5",
+        "fpgaBall": "N15",
+        "rtlPort": "adc_d[2]",
+        "xyMM": [
+          77.12050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D2",
+        "connectedPads": [
+          "J_ADC1_SIG_5"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_6",
+        "fpgaBall": "P19",
+        "rtlPort": "adc_d[3]",
+        "xyMM": [
+          77.12050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D3",
+        "connectedPads": [
+          "J_ADC1_SIG_6"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_7",
+        "fpgaBall": "M17",
+        "rtlPort": "adc_d[4]",
+        "xyMM": [
+          74.58050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D4",
+        "connectedPads": [
+          "J_ADC1_SIG_7"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_8",
+        "fpgaBall": "P20",
+        "rtlPort": "adc_d[5]",
+        "xyMM": [
+          74.58050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D5",
+        "connectedPads": [
+          "J_ADC1_SIG_8"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_9",
+        "fpgaBall": "M16",
+        "rtlPort": "adc_d[6]",
+        "xyMM": [
+          72.04050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D6",
+        "connectedPads": [
+          "J_ADC1_SIG_9"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_10",
+        "fpgaBall": "M15",
+        "rtlPort": "adc_d[7]",
+        "xyMM": [
+          72.04050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D7",
+        "connectedPads": [
+          "J_ADC1_SIG_10"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_11",
+        "fpgaBall": "L15",
+        "rtlPort": "adc_d[8]",
+        "xyMM": [
+          69.50050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D8",
+        "connectedPads": [
+          "J_ADC1_SIG_11"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_12",
+        "fpgaBall": "L14",
+        "rtlPort": "adc_d[9]",
+        "xyMM": [
+          69.50050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D9",
+        "connectedPads": [
+          "J_ADC1_SIG_12"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_13",
+        "fpgaBall": "J17",
+        "rtlPort": "adc_d[10]",
+        "xyMM": [
+          66.96050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D10",
+        "connectedPads": [
+          "J_ADC1_SIG_13"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_14",
+        "fpgaBall": "K17",
+        "rtlPort": "adc_d[11]",
+        "xyMM": [
+          66.96050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D11",
+        "connectedPads": [
+          "J_ADC1_SIG_14"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_15",
+        "fpgaBall": "K18",
+        "rtlPort": "adc_d[12]",
+        "xyMM": [
+          64.42050108000001,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_D12",
+        "connectedPads": [
+          "J_ADC1_SIG_15"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_16",
+        "fpgaBall": "K19",
+        "rtlPort": "adc_d[13]",
+        "xyMM": [
+          64.42050108000001,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_D13",
+        "connectedPads": [
+          "J_ADC1_SIG_16"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_17",
+        "fpgaBall": "H19",
+        "rtlPort": "adc_clk",
+        "xyMM": [
+          61.88050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_28",
+        "connectedPads": [
+          "R_ADC1_CLK_SRC_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_18",
+        "fpgaBall": "J19",
+        "rtlPort": "adc_oeb_n",
+        "xyMM": [
+          61.88050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_OEB",
+        "connectedPads": [
+          "J_ADC1_SIG_1",
+          "R_ADC1_OEB_PU_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_19",
+        "fpgaBall": "F20",
+        "rtlPort": "adc_otr",
+        "xyMM": [
+          59.34050108,
+          -10.28020042
+        ],
+        "gerberNet": "ADC1_OTR",
+        "connectedPads": [
+          "J_ADC1_SIG_18"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_20",
+        "fpgaBall": "F19",
+        "rtlPort": "adc_pdn",
+        "xyMM": [
+          59.34050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "ADC1_PDN",
+        "connectedPads": [
+          "J_ADC1_SIG_17",
+          "R_ADC1_PDN_PU_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_21",
+        "fpgaBall": "K16",
+        "rtlPort": "da1_data[0]",
+        "xyMM": [
+          56.800501080000004,
+          -10.28020042
+        ],
+        "gerberNet": "NET_29",
+        "connectedPads": [
+          "R_DAC_P1_DB0_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_22",
+        "fpgaBall": "L16",
+        "rtlPort": "da1_data[1]",
+        "xyMM": [
+          56.800501080000004,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_30",
+        "connectedPads": [
+          "R_DAC_P1_DB1_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_23",
+        "fpgaBall": "L20",
+        "rtlPort": "da1_data[2]",
+        "xyMM": [
+          54.260501080000004,
+          -10.28020042
+        ],
+        "gerberNet": "NET_31",
+        "connectedPads": [
+          "R_DAC_P1_DB2_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_24",
+        "fpgaBall": "L19",
+        "rtlPort": "da1_data[3]",
+        "xyMM": [
+          54.260501080000004,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_32",
+        "connectedPads": [
+          "R_DAC_P1_DB3_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_25",
+        "fpgaBall": "T20",
+        "rtlPort": "da1_data[4]",
+        "xyMM": [
+          51.72050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_33",
+        "connectedPads": [
+          "R_DAC_P1_DB4_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_26",
+        "fpgaBall": "U20",
+        "rtlPort": "da1_data[5]",
+        "xyMM": [
+          51.72050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_34",
+        "connectedPads": [
+          "R_DAC_P1_DB5_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_27",
+        "fpgaBall": "N19",
+        "rtlPort": "da1_data[6]",
+        "xyMM": [
+          49.18050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_35",
+        "connectedPads": [
+          "R_DAC_P1_DB6_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_28",
+        "fpgaBall": "N18",
+        "rtlPort": "da1_data[7]",
+        "xyMM": [
+          49.18050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_36",
+        "connectedPads": [
+          "R_DAC_P1_DB7_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_29",
+        "fpgaBall": "M20",
+        "rtlPort": "da1_data[8]",
+        "xyMM": [
+          46.64050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_37",
+        "connectedPads": [
+          "R_DAC_P1_DB8_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_30",
+        "fpgaBall": "N20",
+        "rtlPort": "da1_data[9]",
+        "xyMM": [
+          46.64050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_38",
+        "connectedPads": [
+          "R_DAC_P1_DB9_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_31",
+        "fpgaBall": "J21",
+        "rtlPort": "da1_data[10]",
+        "xyMM": [
+          44.100501079999994,
+          -10.28020042
+        ],
+        "gerberNet": "NET_39",
+        "connectedPads": [
+          "R_DAC_P1_DB10_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_32",
+        "fpgaBall": "J20",
+        "rtlPort": "da1_data[11]",
+        "xyMM": [
+          44.100501079999994,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_40",
+        "connectedPads": [
+          "R_DAC_P1_DB11_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_33",
+        "fpgaBall": "G20",
+        "rtlPort": "da1_data[12]",
+        "xyMM": [
+          41.560501079999995,
+          -10.28020042
+        ],
+        "gerberNet": "NET_41",
+        "connectedPads": [
+          "R_DAC_P1_DB12_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_34",
+        "fpgaBall": "H20",
+        "rtlPort": "da1_data[13]",
+        "xyMM": [
+          41.560501079999995,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_42",
+        "connectedPads": [
+          "R_DAC_P1_DB13_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_35",
+        "fpgaBall": "L18",
+        "rtlPort": "da1_clk",
+        "xyMM": [
+          39.020501079999995,
+          -10.28020042
+        ],
+        "gerberNet": "NET_43",
+        "connectedPads": [
+          "R_DAC_CLK1_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_36",
+        "fpgaBall": "M18",
+        "rtlPort": "da1_wrt",
+        "xyMM": [
+          39.020501079999995,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_44",
+        "connectedPads": [
+          "R_DAC_WRT1_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_37",
+        "fpgaBall": "F21",
+        "rtlPort": "da2_data[0]",
+        "xyMM": [
+          36.480501079999996,
+          -10.28020042
+        ],
+        "gerberNet": "NET_45",
+        "connectedPads": [
+          "R_DAC_P2_DB0_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_38",
+        "fpgaBall": "F18",
+        "rtlPort": "da2_data[1]",
+        "xyMM": [
+          36.480501079999996,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_46",
+        "connectedPads": [
+          "R_DAC_P2_DB1_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_39",
+        "fpgaBall": "E17",
+        "rtlPort": "da2_data[2]",
+        "xyMM": [
+          33.94050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_47",
+        "connectedPads": [
+          "R_DAC_P2_DB2_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_40",
+        "fpgaBall": "D17",
+        "rtlPort": "da2_data[3]",
+        "xyMM": [
+          33.94050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_48",
+        "connectedPads": [
+          "R_DAC_P2_DB3_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_41",
+        "fpgaBall": "N22",
+        "rtlPort": "da2_data[4]",
+        "xyMM": [
+          31.400501079999998,
+          -10.28020042
+        ],
+        "gerberNet": "NET_49",
+        "connectedPads": [
+          "R_DAC_P2_DB4_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_42",
+        "fpgaBall": "M22",
+        "rtlPort": "da2_data[5]",
+        "xyMM": [
+          31.400501079999998,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_50",
+        "connectedPads": [
+          "R_DAC_P2_DB5_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_43",
+        "fpgaBall": "M21",
+        "rtlPort": "da2_data[6]",
+        "xyMM": [
+          28.86050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_51",
+        "connectedPads": [
+          "R_DAC_P2_DB6_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_44",
+        "fpgaBall": "L21",
+        "rtlPort": "da2_data[7]",
+        "xyMM": [
+          28.86050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_52",
+        "connectedPads": [
+          "R_DAC_P2_DB7_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_45",
+        "fpgaBall": "K22",
+        "rtlPort": "da2_data[8]",
+        "xyMM": [
+          26.32050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_53",
+        "connectedPads": [
+          "R_DAC_P2_DB8_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_46",
+        "fpgaBall": "K21",
+        "rtlPort": "da2_data[9]",
+        "xyMM": [
+          26.32050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_54",
+        "connectedPads": [
+          "R_DAC_P2_DB9_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_47",
+        "fpgaBall": "J22",
+        "rtlPort": "da2_data[10]",
+        "xyMM": [
+          23.780501079999997,
+          -10.28020042
+        ],
+        "gerberNet": "NET_55",
+        "connectedPads": [
+          "R_DAC_P2_DB10_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_48",
+        "fpgaBall": "H22",
+        "rtlPort": "da2_data[11]",
+        "xyMM": [
+          23.780501079999997,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_56",
+        "connectedPads": [
+          "R_DAC_P2_DB11_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_49",
+        "fpgaBall": "G22",
+        "rtlPort": "da2_data[12]",
+        "xyMM": [
+          21.240501079999998,
+          -10.28020042
+        ],
+        "gerberNet": "NET_57",
+        "connectedPads": [
+          "R_DAC_P2_DB12_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_50",
+        "fpgaBall": "G21",
+        "rtlPort": "da2_data[13]",
+        "xyMM": [
+          21.240501079999998,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_58",
+        "connectedPads": [
+          "R_DAC_P2_DB13_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_51",
+        "fpgaBall": "E19",
+        "rtlPort": "da2_clk",
+        "xyMM": [
+          18.70050108,
+          -10.28020042
+        ],
+        "gerberNet": "NET_59",
+        "connectedPads": [
+          "R_DAC_CLK2_1"
+        ]
+      },
+      {
+        "pin": "J_J2_RISER_52",
+        "fpgaBall": "D19",
+        "rtlPort": "da2_wrt",
+        "xyMM": [
+          18.70050108,
+          -12.820200419999999
+        ],
+        "gerberNet": "NET_60",
+        "connectedPads": [
+          "R_DAC_WRT2_1"
+        ]
+      }
+    ],
+    "j3Ad7606Checks": [
+      {
+        "pin": "J_J3_RISER_19",
+        "fpgaBall": "AB18",
+        "signal": "DB15",
+        "modulePad": "J_ADC2_DIG_37",
+        "xyMM": [
+          36.604900119999996,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_20",
+        "fpgaBall": "AA18",
+        "signal": "DB16_DB0",
+        "modulePad": "J_ADC2_DIG_38",
+        "xyMM": [
+          36.604900119999996,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_21",
+        "fpgaBall": "Y19",
+        "signal": "DB17_DB1",
+        "modulePad": "J_ADC2_DIG_39",
+        "xyMM": [
+          39.144900119999996,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_22",
+        "fpgaBall": "Y18",
+        "signal": "DB13",
+        "modulePad": "J_ADC2_DIG_34",
+        "xyMM": [
+          39.144900119999996,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_23",
+        "fpgaBall": "W20",
+        "signal": "DB14",
+        "modulePad": "J_ADC2_DIG_36",
+        "xyMM": [
+          41.684900119999995,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_24",
+        "fpgaBall": "W17",
+        "signal": "DB10",
+        "modulePad": "J_ADC2_DIG_31",
+        "xyMM": [
+          41.684900119999995,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_25",
+        "fpgaBall": "V18",
+        "signal": "DB11",
+        "modulePad": "J_ADC2_DIG_32",
+        "xyMM": [
+          44.22490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_26",
+        "fpgaBall": "V17",
+        "signal": "DB12",
+        "modulePad": "J_ADC2_DIG_33",
+        "xyMM": [
+          44.22490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_27",
+        "fpgaBall": "U18",
+        "signal": "DB8",
+        "modulePad": "J_ADC2_DIG_28",
+        "xyMM": [
+          46.76490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_28",
+        "fpgaBall": "U17",
+        "signal": "DB9",
+        "modulePad": "J_ADC2_DIG_30",
+        "xyMM": [
+          46.76490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_29",
+        "fpgaBall": "V19",
+        "signal": "DB5",
+        "modulePad": "J_ADC2_DIG_25",
+        "xyMM": [
+          49.30490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_30",
+        "fpgaBall": "T18",
+        "signal": "DB6",
+        "modulePad": "J_ADC2_DIG_26",
+        "xyMM": [
+          49.30490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_31",
+        "fpgaBall": "V20",
+        "signal": "DB7",
+        "modulePad": "J_ADC2_DIG_27",
+        "xyMM": [
+          51.84490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_32",
+        "fpgaBall": "R18",
+        "signal": "DB4",
+        "modulePad": "J_ADC2_DIG_23",
+        "xyMM": [
+          51.84490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_33",
+        "fpgaBall": "N17",
+        "signal": "DB2",
+        "modulePad": "J_ADC2_DIG_20",
+        "xyMM": [
+          54.38490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_34",
+        "fpgaBall": "P17",
+        "signal": "DB3",
+        "modulePad": "J_ADC2_DIG_21",
+        "xyMM": [
+          54.38490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_35",
+        "fpgaBall": "R16",
+        "signal": "FRSTDATA",
+        "modulePad": "J_ADC2_DIG_19",
+        "xyMM": [
+          56.92490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_36",
+        "fpgaBall": "P15",
+        "signal": "CS_N",
+        "modulePad": "J_ADC2_DIG_16",
+        "xyMM": [
+          56.92490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": 33
+      },
+      {
+        "pin": "J_J3_RISER_38",
+        "fpgaBall": "P14",
+        "signal": "BUSY",
+        "modulePad": "J_ADC2_DIG_18",
+        "xyMM": [
+          59.464900119999996,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_39",
+        "fpgaBall": "N14",
+        "signal": "RESET",
+        "modulePad": "J_ADC2_DIG_14",
+        "xyMM": [
+          62.004900119999995,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_40",
+        "fpgaBall": "N13",
+        "signal": "RD_N_SCLK",
+        "modulePad": "J_ADC2_DIG_15",
+        "xyMM": [
+          62.004900119999995,
+          -93.62169998
+        ],
+        "viaSeriesOhms": 33
+      },
+      {
+        "pin": "J_J3_RISER_41",
+        "fpgaBall": "V9",
+        "signal": "STBY",
+        "modulePad": "J_ADC2_DIG_10",
+        "xyMM": [
+          64.54490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_42",
+        "fpgaBall": "W9",
+        "signal": "WR_N",
+        "modulePad": "J_ADC2_DIG_12",
+        "xyMM": [
+          64.54490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": 33
+      },
+      {
+        "pin": "J_J3_RISER_43",
+        "fpgaBall": "Y9",
+        "signal": "CONVST",
+        "modulePad": "J_ADC2_DIG_7",
+        "xyMM": [
+          67.08490012,
+          -96.16169998
+        ],
+        "viaSeriesOhms": 33
+      },
+      {
+        "pin": "J_J3_RISER_44",
+        "fpgaBall": "V8",
+        "signal": "OS2",
+        "modulePad": "J_ADC2_DIG_8",
+        "xyMM": [
+          67.08490012,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_45",
+        "fpgaBall": "U7",
+        "signal": "OS0",
+        "modulePad": "J_ADC2_DIG_5",
+        "xyMM": [
+          69.62490011999999,
+          -96.16169998
+        ],
+        "viaSeriesOhms": null
+      },
+      {
+        "pin": "J_J3_RISER_46",
+        "fpgaBall": "AB7",
+        "signal": "OS1",
+        "modulePad": "J_ADC2_DIG_6",
+        "xyMM": [
+          69.62490011999999,
+          -93.62169998
+        ],
+        "viaSeriesOhms": null
+      }
+    ],
+    "ncJ3Pins": [
+      37,
+      54
+    ],
+    "unchangedNonJ3PinCount": 339,
+    "unchangedConnectivityPinCount": 395,
+    "copperLayers": 6,
+    "viaCount": 99,
+    "viaDrillMM": 0.3
+  },
+  "smtStock": {
+    "time": "2026-11-24T16:41:20.277809+08:00",
+    "source": "https://www.jlc-smt.com/api/smtComponentOrder/componentSearchController/selectPasteComponentList",
+    "allElevenAvailableForTwoBoards": true,
+    "C42372517Above2800": true,
+    "parts": [
+      {
+        "code": "C14663",
+        "success": true,
+        "requiredPerBoard": 3,
+        "serverDate": "Tue, 24 Nov 2026 08:38:48 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 15331,
+        "componentBrand": "YAGEO(国巨)",
+        "componentModel": "CC0603KRX7R9BB104",
+        "stockNum": 51093409,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0206,
+        "componentSpecification": "0603",
+        "paramTextAll": "容值:100nF,精度:±10%,额定电压:50V,温度系数:X7R",
+        "encapsulationNumber": 4000
+      },
+      {
+        "code": "C25804",
+        "success": true,
+        "requiredPerBoard": 7,
+        "serverDate": "Tue, 24 Nov 2026 08:38:48 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 26547,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF1002T5E",
+        "stockNum": 41359910,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0069,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:10000Ω,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C15849",
+        "success": true,
+        "requiredPerBoard": 3,
+        "serverDate": "Tue, 24 Nov 2026 08:38:49 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 16531,
+        "componentBrand": "SAMSUNG(三星)",
+        "componentModel": "CL10A105KB8NNNC",
+        "stockNum": 11789375,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.052,
+        "componentSpecification": "0603",
+        "paramTextAll": "容值:1uF,精度:±10%,额定电压:50V,温度系数:X5R",
+        "encapsulationNumber": 4000
+      },
+      {
+        "code": "C31850",
+        "success": true,
+        "requiredPerBoard": 8,
+        "serverDate": "Tue, 24 Nov 2026 08:38:50 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 32812,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF2202T5E",
+        "stockNum": 2137493,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0158,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:22000Ω,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C23140",
+        "success": true,
+        "requiredPerBoard": 37,
+        "serverDate": "Tue, 24 Nov 2026 08:38:50 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 23867,
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "componentModel": "0603WAF330JT5E",
+        "stockNum": 3537069,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "smtWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "base",
+        "status": "yes",
+        "consultPrice": 0.0072,
+        "componentSpecification": "0603",
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:33000mΩ,精度:±1%,功率:0.1W,工作电压:75V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "encapsulationNumber": 5000
+      },
+      {
+        "code": "C42372517",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Tue, 24 Nov 2026 08:38:51 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 44255758,
+        "componentBrand": "hanxia(韩下)",
+        "componentModel": "HX PZ2.54-2x9P ZZ",
+        "stockNum": 2843,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 0.502,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插针结构:2x9P,间距:2.54mm,行距:2.54mm,圆针/方针:方针,安装方式:直插,排数:双排,总PIN位数:18P,额定电流:3A,额定电压:1000V,配合针长度:6mm,塑高:2.5mm,端接针长度:3mm,触头材质:铜合金,触头镀层:金,工作温度:-40℃~+105℃,颜色:黑色,附加特征:-",
+        "encapsulationNumber": 500
+      },
+      {
+        "code": "C2894979",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Tue, 24 Nov 2026 08:38:52 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3132655,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PZ254-2-18-Z-8.5",
+        "stockNum": 1291,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 1.492,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插针结构:2x18P,间距:2.54mm,行距:2.54mm,圆针/方针:方针,安装方式:直插,安装方式:直插,排数:双排,总PIN位数:36,总PIN位数:36P,额定电流:3A,额定电压:-,配合针长度:6mm,塑高:2.5mm,端接针长度:3mm,触头材质:黄铜,工作温度:-40℃~+105℃,颜色:黑色",
+        "encapsulationNumber": 500
+      },
+      {
+        "code": "C2897414",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Tue, 24 Nov 2026 08:41:17 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3142419,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PM254-2-13-Z-8.5",
+        "stockNum": 12071,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 1.39,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:2x13P,间距:2.54mm,行距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:双排,总孔位数:26,总孔位数:26P,额定电流:3A,额定电压:-,插孔方向:顶部,塑高:8.5mm,触头材质:铜合金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 96
+      },
+      {
+        "code": "C54620420",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Tue, 24 Nov 2026 08:41:20 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 58020344,
+        "componentBrand": "HMTCONN(华明通)",
+        "componentModel": "HMT-PM254-1*13Z-H85",
+        "stockNum": 238,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 0.658,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:1x13P,间距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:单排,总孔位数:13P,额定电流:3A,插孔方向:顶部,塑高:8.5mm,触头材质:黄铜,触头镀层:金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 240
+      },
+      {
+        "code": "C2897413",
+        "success": true,
+        "requiredPerBoard": 1,
+        "serverDate": "Tue, 24 Nov 2026 08:41:18 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 3142418,
+        "componentBrand": "HCTL(华灿天禄)",
+        "componentModel": "PM254-2-12-Z-8.5",
+        "stockNum": 28696,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 2.0419,
+        "componentSpecification": "插件,P=2.54mm",
+        "paramTextAll": "插孔结构:2x12P,间距:2.54mm,行距:2.54mm,圆孔/方孔:方孔,安装方式:直插,排数:双排,总孔位数:24,总孔位数:24P,额定电流:3A,额定电压:-,插孔方向:顶部,塑高:8.5mm,触头材质:铜合金,工作温度:-40℃~+105℃,针脚长度:3.2mm",
+        "encapsulationNumber": 96
+      },
+      {
+        "code": "C914554",
+        "success": true,
+        "requiredPerBoard": 8,
+        "serverDate": "Tue, 24 Nov 2026 08:41:19 GMT",
+        "enoughForTwoBoards": true,
+        "componentId": 985455,
+        "componentBrand": "DreamLNK(骏晔科技)",
+        "componentModel": "SMA-KWE902",
+        "stockNum": 2632,
+        "assemblyComponentFlag": false,
+        "assemblyMode": "manualWeld",
+        "componentProductType": 0,
+        "orderLibraryType": "expand",
+        "status": "yes",
+        "consultPrice": 3.4,
+        "componentSpecification": "插件",
+        "paramTextAll": "连接器类型:板端,接口类型:内孔,端口数量:1,接口直径:5.35mm,接口长度/高度:-,频率:6GHz,射频系列:SMA,阻抗:50Ω,样式:弯头,工作温度:-55℃~+125℃",
+        "encapsulationNumber": 100
+      }
+    ]
+  },
+  "smtPlacement": {
+    "verified": true,
+    "gerberName": "R29C_制板Gerber.zip",
+    "gerberSha256": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+    "actualR29CGerber": true,
+    "officialPackageUuidSource": "https://lceda.cn/api/products/getPackageUuidByCodes",
+    "officialFootprintSource": "https://lceda.cn/api/components/searchByUuids",
+    "catalogAttribution": "嘉立创EDA/EasyEDA官方库",
+    "catalogHomePages": [
+      "https://lceda.cn/",
+      "https://easyeda.com/"
+    ],
+    "rotationConventionSource": "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly",
+    "boms": 11,
+    "topPlacements": 71,
+    "maxCenterOrPadPositionErrorMm": 1.6407315411711629e-06,
+    "roundedErrorMm": 0.0,
+    "sma": {
+      "code": "C914554",
+      "modelId": "3ae673385cb44f72a815ba1b27bf21bb",
+      "atZero": "+Y",
+      "at90Degrees": "-X"
+    },
+    "officialPreviewModels": {
+      "C914554": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/3ae673385cb44f72a815ba1b27bf21bb",
+        "modelSha256": "cbf636efcf452c595d92c3f284247ec22932d376deab2914a7f623bd9c057aea",
+        "vertices": 7424,
+        "libraryRotation": "0,0,180",
+        "cplRotation": 90
+      },
+      "C42372517": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/7cbee04e8a9342518e2b5effd8f02660",
+        "modelSha256": "0eba1401c6a6fd0c250519d7c9a837e1b77c78a323cc08faa3413a46c101baad",
+        "vertices": 1819,
+        "libraryRotation": "0,0,0",
+        "cplRotation": 90
+      },
+      "C2894979": {
+        "modelSource": "https://modules.lceda.cn/3dmodel/e1763f62a0104123be23b6a4f10cdd7e",
+        "modelSha256": "a6519d569bf9120399c33cfbf6f388aae593da6f4d676e39185053f93b936193",
+        "vertices": 1588,
+        "libraryRotation": "0,0,0",
+        "cplRotation": 90
+      }
+    },
+    "C54620420HasOfficial3DModel": false,
+    "verifiedPlacements": [
+      {
+        "designator": "C_ADC1_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.1054863242426559e-06
+      },
+      {
+        "designator": "C_DAC_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 3.1240997831442806e-07
+      },
+      {
+        "designator": "C_AD7606_100N",
+        "code": "C14663",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.6568547175425996e-08
+      },
+      {
+        "designator": "R_ADC1_OEB_PU",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.3601472208767716e-07
+      },
+      {
+        "designator": "R_ADC1_PDN_PU",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.3416587715074783e-07
+      },
+      {
+        "designator": "R_ADC1_CLK_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.4217243046383888e-06
+      },
+      {
+        "designator": "R_DAC_CLK1_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.277309879454235e-07
+      },
+      {
+        "designator": "R_DAC_WRT1_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.571355205594305e-07
+      },
+      {
+        "designator": "R_DAC_CLK2_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 6.859300269201055e-07
+      },
+      {
+        "designator": "R_DAC_WRT2_PD",
+        "code": "C25804",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 7.088018019600342e-07
+      },
+      {
+        "designator": "C_ADC1_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.0429285685459107e-06
+      },
+      {
+        "designator": "C_DAC_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 2.5632011610337275e-07
+      },
+      {
+        "designator": "C_AD7606_1U",
+        "code": "C15849",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 2.0396078348461255e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS0",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.920365878928195e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS1",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.161395157766969e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_CONVST",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 1.124322015464516e-06
+      },
+      {
+        "designator": "R_AD7606_BIAS_OS2",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 5.408327104493132e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_WR_N",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 9.178779911001428e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_RESET",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 8.450443826238407e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_RD_N_SCLK",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 9.035485518776987e-07
+      },
+      {
+        "designator": "R_AD7606_BIAS_CS_N",
+        "code": "C31850",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 8.89999994201849e-07
+      },
+      {
+        "designator": "R_DAC_P1_DB0",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856142672083e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB3",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856142672083e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB4",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB5",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB6",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB7",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB8",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB9",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB10",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB11",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB12",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P1_DB13",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_CLK1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_WRT1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB0",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB1",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB3",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 4.976946884431148e-07
+      },
+      {
+        "designator": "R_DAC_P2_DB4",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB5",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB6",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.144901744022219e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB7",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856107682285e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB8",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.144901744022219e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB9",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.0965856107682285e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB10",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB11",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB12",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_P2_DB13",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_DAC_CLK2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017406709003e-06
+      },
+      {
+        "designator": "R_DAC_WRT2",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.096585607269249e-06
+      },
+      {
+        "designator": "R_ADC1_CLK_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.1449017473735378e-06
+      },
+      {
+        "designator": "R_AD7606_CONVST_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2165524665426424e-07
+      },
+      {
+        "designator": "R_AD7606_WR_N_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 8.881441336095638e-07
+      },
+      {
+        "designator": "R_AD7606_RD_N_SCLK_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.403702481811691e-07
+      },
+      {
+        "designator": "R_AD7606_CS_N_SRC",
+        "code": "C23140",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.403702481811691e-07
+      },
+      {
+        "designator": "J_ADC1_SIG",
+        "code": "C42372517",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 5.161395273405449e-07
+      },
+      {
+        "designator": "J_DAC_P1",
+        "code": "C2894979",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2806248513552633e-06
+      },
+      {
+        "designator": "J_ADC2_DIG_2x13",
+        "code": "C2897414",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.720169565921669e-07
+      },
+      {
+        "designator": "J_ADC2_DIG_1x13",
+        "code": "C54620420",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 4.7201694515163557e-07
+      },
+      {
+        "designator": "J_ADC2_ANA",
+        "code": "C2897413",
+        "rotationDegrees": 0,
+        "maxCenterOrPadPositionErrorMm": 7.169379466892188e-07
+      },
+      {
+        "designator": "J_ADC2_CH1",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2336936422479619e-06
+      },
+      {
+        "designator": "J_ADC2_CH2",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.4144963797765213e-06
+      },
+      {
+        "designator": "J_ADC2_CH3",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.3329666176900516e-06
+      },
+      {
+        "designator": "J_ADC2_CH4",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2894960264958144e-06
+      },
+      {
+        "designator": "J_ADC2_CH5",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.4720054364821937e-06
+      },
+      {
+        "designator": "J_ADC2_CH6",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.2083045997335367e-06
+      },
+      {
+        "designator": "J_ADC2_CH7",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.6407315411711629e-06
+      },
+      {
+        "designator": "J_ADC2_CH8",
+        "code": "C914554",
+        "rotationDegrees": 90,
+        "maxCenterOrPadPositionErrorMm": 1.18000000082219e-06
+      }
+    ]
+  },
+  "pcbChanges": {
+    "title": "Top_carrier_R29C",
+    "uuid": "3d23a8d77e375c46af2e544a5cde75a7",
+    "archiveSha256": "0686c535efdc20e21a99bfa0eaadba83114160ec612f4a5066afa3368c605f4c",
+    "pcbSha256": "ae2a368792c1eced33802afd56f58271de6d52a26868fcda96a428d49ff5752b",
+    "trimmedPrimitives": [
+      "r12track47",
+      "r12track87",
+      "r12track95",
+      "r12track96",
+      "r12track113",
+      "r12track135",
+      "r12track136",
+      "r12track137",
+      "r12track151",
+      "r12track152",
+      "r12track155",
+      "r12track179",
+      "r12track180",
+      "r12track183",
+      "r12track206",
+      "r12track207",
+      "r12track210",
+      "r12track286",
+      "r12track287",
+      "r12track314",
+      "r12track326",
+      "r12track335",
+      "r12track360",
+      "r12track368",
+      "r12track379",
+      "r12track397",
+      "r12track419",
+      "r12track427",
+      "r12track436",
+      "r12track451",
+      "r12track511",
+      "r12track525",
+      "r12track1221",
+      "r12track1225",
+      "r12track1229",
+      "r12track1230",
+      "r12track1434"
+    ],
+    "tracks": [
+      {
+        "pin": 56,
+        "net": "+5V_MODULES",
+        "layer": 1,
+        "a": [
+          82.3249,
+          -93.6217
+        ],
+        "b": [
+          83.61003483381465,
+          -95.23413124606463
+        ],
+        "width": 0.7999999999459999
+      },
+      {
+        "pin": 32,
+        "net": "AD7606_DB4",
+        "layer": 1,
+        "a": [
+          51.8449,
+          -93.6217
+        ],
+        "b": [
+          53.1049,
+          -95.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 32,
+        "net": "AD7606_DB4",
+        "layer": 17,
+        "a": [
+          53.1049,
+          -95.5317
+        ],
+        "b": [
+          53.1049,
+          -96.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 32,
+        "net": "AD7606_DB4",
+        "layer": 17,
+        "a": [
+          53.1049,
+          -96.4117
+        ],
+        "b": [
+          52.9849,
+          -96.7317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 32,
+        "net": "AD7606_DB4",
+        "layer": 17,
+        "a": [
+          52.9849,
+          -96.7317
+        ],
+        "b": [
+          52.74636005507847,
+          -97.06336005514046
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 38,
+        "net": "AD7606_BUSY",
+        "layer": 1,
+        "a": [
+          59.4649,
+          -93.6217
+        ],
+        "b": [
+          60.7049,
+          -95.8117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 38,
+        "net": "AD7606_BUSY",
+        "layer": 1,
+        "a": [
+          60.7049,
+          -95.8117
+        ],
+        "b": [
+          60.7449,
+          -96.2517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 38,
+        "net": "AD7606_BUSY",
+        "layer": 1,
+        "a": [
+          60.7449,
+          -96.2517
+        ],
+        "b": [
+          60.7049,
+          -96.8517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 38,
+        "net": "AD7606_BUSY",
+        "layer": 17,
+        "a": [
+          60.7049,
+          -96.8517
+        ],
+        "b": [
+          60.36636005507847,
+          -97.06336005514046
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 44,
+        "net": "AD7606_OS2",
+        "layer": 1,
+        "a": [
+          67.0849,
+          -93.6217
+        ],
+        "b": [
+          68.3449,
+          -95.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 44,
+        "net": "AD7606_OS2",
+        "layer": 17,
+        "a": [
+          68.3449,
+          -95.5317
+        ],
+        "b": [
+          68.3449,
+          -96.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 44,
+        "net": "AD7606_OS2",
+        "layer": 17,
+        "a": [
+          68.3449,
+          -96.4117
+        ],
+        "b": [
+          68.2249,
+          -96.7317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 44,
+        "net": "AD7606_OS2",
+        "layer": 17,
+        "a": [
+          68.2249,
+          -96.7317
+        ],
+        "b": [
+          67.98636005515415,
+          -97.06336005506643
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 28,
+        "net": "AD7606_DB9",
+        "layer": 17,
+        "a": [
+          46.764900000000004,
+          -93.6217
+        ],
+        "b": [
+          47.666658964179376,
+          -95.26034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          44.2249,
+          -96.1617
+        ],
+        "b": [
+          42.9849,
+          -93.9717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          42.9849,
+          -93.9717
+        ],
+        "b": [
+          42.9449,
+          -93.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          42.9449,
+          -93.5317
+        ],
+        "b": [
+          43.1449,
+          -92.9317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          43.1449,
+          -92.9317
+        ],
+        "b": [
+          43.5449,
+          -92.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          43.5449,
+          -92.5317
+        ],
+        "b": [
+          44.0249,
+          -92.3717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          44.0249,
+          -92.3717
+        ],
+        "b": [
+          44.5449,
+          -92.3717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          44.5449,
+          -92.3717
+        ],
+        "b": [
+          44.8249,
+          -92.4917
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 25,
+        "net": "AD7606_DB11",
+        "layer": 17,
+        "a": [
+          44.8249,
+          -92.4917
+        ],
+        "b": [
+          45.12565241894119,
+          -92.71934758095938
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 27,
+        "net": "AD7606_DB8",
+        "layer": 1,
+        "a": [
+          46.764900000000004,
+          -96.1617
+        ],
+        "b": [
+          48.0249,
+          -94.2517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 27,
+        "net": "AD7606_DB8",
+        "layer": 17,
+        "a": [
+          48.0249,
+          -94.2517
+        ],
+        "b": [
+          48.0249,
+          -93.3717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 27,
+        "net": "AD7606_DB8",
+        "layer": 17,
+        "a": [
+          48.0249,
+          -93.3717
+        ],
+        "b": [
+          47.904900000000005,
+          -93.0517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 27,
+        "net": "AD7606_DB8",
+        "layer": 17,
+        "a": [
+          47.904900000000005,
+          -93.0517
+        ],
+        "b": [
+          47.666658964179376,
+          -92.72034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 33,
+        "net": "AD7606_DB2",
+        "layer": 2,
+        "a": [
+          54.3849,
+          -96.1617
+        ],
+        "b": [
+          55.624900000000004,
+          -93.9717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 33,
+        "net": "AD7606_DB2",
+        "layer": 2,
+        "a": [
+          55.624900000000004,
+          -93.9717
+        ],
+        "b": [
+          55.6649,
+          -93.4517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 33,
+        "net": "AD7606_DB2",
+        "layer": 2,
+        "a": [
+          55.6649,
+          -93.4517
+        ],
+        "b": [
+          55.3849,
+          -92.6117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 33,
+        "net": "AD7606_DB2",
+        "layer": 17,
+        "a": [
+          55.3849,
+          -92.6117
+        ],
+        "b": [
+          55.366676540772616,
+          -92.80832345924591
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 39,
+        "net": "AD7606_RESET",
+        "layer": 1,
+        "a": [
+          62.0049,
+          -96.1617
+        ],
+        "b": [
+          62.90636005507847,
+          -94.52336005514047
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 41,
+        "net": "AD7606_STBY",
+        "layer": 17,
+        "a": [
+          64.5449,
+          -96.1617
+        ],
+        "b": [
+          65.44636005507847,
+          -94.52336005514047
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "layer": 2,
+        "a": [
+          67.0849,
+          -96.1617
+        ],
+        "b": [
+          68.3449,
+          -94.2517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "layer": 1,
+        "a": [
+          68.3449,
+          -94.2517
+        ],
+        "b": [
+          68.3449,
+          -93.3717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "layer": 1,
+        "a": [
+          68.3449,
+          -93.3717
+        ],
+        "b": [
+          68.0649,
+          -92.7717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "layer": 1,
+        "a": [
+          68.0649,
+          -92.7717
+        ],
+        "b": [
+          67.50489999999999,
+          -92.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "layer": 1,
+        "a": [
+          67.50489999999999,
+          -92.4117
+        ],
+        "b": [
+          67.08499999991199,
+          -92.3467010909141
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 45,
+        "net": "AD7606_OS0",
+        "layer": 16,
+        "a": [
+          69.6249,
+          -96.1617
+        ],
+        "b": [
+          70.8649,
+          -93.9717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 45,
+        "net": "AD7606_OS0",
+        "layer": 16,
+        "a": [
+          70.8649,
+          -93.9717
+        ],
+        "b": [
+          70.9049,
+          -93.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 45,
+        "net": "AD7606_OS0",
+        "layer": 16,
+        "a": [
+          70.9049,
+          -93.5317
+        ],
+        "b": [
+          70.7849,
+          -93.0517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 45,
+        "net": "AD7606_OS0",
+        "layer": 16,
+        "a": [
+          70.7849,
+          -93.0517
+        ],
+        "b": [
+          70.52665896417938,
+          -92.72034103570661
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 19,
+        "net": "AD7606_DB15",
+        "layer": 16,
+        "a": [
+          36.6049,
+          -96.1617
+        ],
+        "b": [
+          37.722781018986346,
+          -94.23485889483005
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 20,
+        "net": "AD7606_DB16_DB0",
+        "layer": 2,
+        "a": [
+          36.6049,
+          -93.6217
+        ],
+        "b": [
+          37.8249,
+          -95.7717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 20,
+        "net": "AD7606_DB16_DB0",
+        "layer": 2,
+        "a": [
+          37.8249,
+          -95.7717
+        ],
+        "b": [
+          37.8649,
+          -96.3717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 20,
+        "net": "AD7606_DB16_DB0",
+        "layer": 2,
+        "a": [
+          37.8649,
+          -96.3717
+        ],
+        "b": [
+          37.76215222360945,
+          -96.69676468533723
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 21,
+        "net": "AD7606_DB17_DB1",
+        "layer": 2,
+        "a": [
+          39.1449,
+          -96.1617
+        ],
+        "b": [
+          40.3849,
+          -93.9717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 21,
+        "net": "AD7606_DB17_DB1",
+        "layer": 2,
+        "a": [
+          40.3849,
+          -93.9717
+        ],
+        "b": [
+          40.4249,
+          -93.3317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 21,
+        "net": "AD7606_DB17_DB1",
+        "layer": 2,
+        "a": [
+          40.4249,
+          -93.3317
+        ],
+        "b": [
+          40.26552216975444,
+          -93.01366943755392
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 22,
+        "net": "AD7606_DB13",
+        "layer": 1,
+        "a": [
+          39.1449,
+          -93.6217
+        ],
+        "b": [
+          40.3849,
+          -95.8117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 22,
+        "net": "AD7606_DB13",
+        "layer": 1,
+        "a": [
+          40.3849,
+          -95.8117
+        ],
+        "b": [
+          40.4249,
+          -96.2517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 22,
+        "net": "AD7606_DB13",
+        "layer": 1,
+        "a": [
+          40.4249,
+          -96.2517
+        ],
+        "b": [
+          40.3049,
+          -96.7317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 22,
+        "net": "AD7606_DB13",
+        "layer": 1,
+        "a": [
+          40.3049,
+          -96.7317
+        ],
+        "b": [
+          40.046360055078466,
+          -97.06336005514046
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 23,
+        "net": "AD7606_DB14",
+        "layer": 1,
+        "a": [
+          41.6849,
+          -96.1617
+        ],
+        "b": [
+          42.9049,
+          -94.0117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 23,
+        "net": "AD7606_DB14",
+        "layer": 1,
+        "a": [
+          42.9049,
+          -94.0117
+        ],
+        "b": [
+          42.9449,
+          -93.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 23,
+        "net": "AD7606_DB14",
+        "layer": 1,
+        "a": [
+          42.9449,
+          -93.4117
+        ],
+        "b": [
+          42.7849,
+          -92.9717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 23,
+        "net": "AD7606_DB14",
+        "layer": 1,
+        "a": [
+          42.7849,
+          -92.9717
+        ],
+        "b": [
+          42.515000000056,
+          -92.65404016172315
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 24,
+        "net": "AD7606_DB10",
+        "layer": 2,
+        "a": [
+          41.6849,
+          -93.6217
+        ],
+        "b": [
+          42.9449,
+          -95.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 24,
+        "net": "AD7606_DB10",
+        "layer": 1,
+        "a": [
+          42.9449,
+          -95.5317
+        ],
+        "b": [
+          42.9449,
+          -96.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 24,
+        "net": "AD7606_DB10",
+        "layer": 1,
+        "a": [
+          42.9449,
+          -96.4117
+        ],
+        "b": [
+          42.8249,
+          -96.7317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 24,
+        "net": "AD7606_DB10",
+        "layer": 1,
+        "a": [
+          42.8249,
+          -96.7317
+        ],
+        "b": [
+          42.58636005512507,
+          -97.06336005509488
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 26,
+        "net": "AD7606_DB12",
+        "layer": 17,
+        "a": [
+          44.2249,
+          -93.6217
+        ],
+        "b": [
+          45.12665896417938,
+          -95.26034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 29,
+        "net": "AD7606_DB5",
+        "layer": 1,
+        "a": [
+          49.3049,
+          -96.1617
+        ],
+        "b": [
+          50.544900000000005,
+          -94.2917
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 29,
+        "net": "AD7606_DB5",
+        "layer": 16,
+        "a": [
+          50.544900000000005,
+          -94.2917
+        ],
+        "b": [
+          50.584900000000005,
+          -93.5317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 29,
+        "net": "AD7606_DB5",
+        "layer": 16,
+        "a": [
+          50.584900000000005,
+          -93.5317
+        ],
+        "b": [
+          50.4649,
+          -93.0517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 29,
+        "net": "AD7606_DB5",
+        "layer": 16,
+        "a": [
+          50.4649,
+          -93.0517
+        ],
+        "b": [
+          50.206658964179375,
+          -92.72034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 30,
+        "net": "AD7606_DB6",
+        "layer": 2,
+        "a": [
+          49.3049,
+          -93.6217
+        ],
+        "b": [
+          50.544900000000005,
+          -95.4917
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 30,
+        "net": "AD7606_DB6",
+        "layer": 17,
+        "a": [
+          50.544900000000005,
+          -95.4917
+        ],
+        "b": [
+          50.584900000000005,
+          -96.2517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 30,
+        "net": "AD7606_DB6",
+        "layer": 17,
+        "a": [
+          50.584900000000005,
+          -96.2517
+        ],
+        "b": [
+          50.4649,
+          -96.7317
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 30,
+        "net": "AD7606_DB6",
+        "layer": 17,
+        "a": [
+          50.4649,
+          -96.7317
+        ],
+        "b": [
+          50.20636005507847,
+          -97.06336005514046
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 31,
+        "net": "AD7606_DB7",
+        "layer": 2,
+        "a": [
+          51.8449,
+          -96.1617
+        ],
+        "b": [
+          53.0649,
+          -94.0117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 31,
+        "net": "AD7606_DB7",
+        "layer": 2,
+        "a": [
+          53.0649,
+          -94.0117
+        ],
+        "b": [
+          53.1049,
+          -93.4117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 31,
+        "net": "AD7606_DB7",
+        "layer": 2,
+        "a": [
+          53.1049,
+          -93.4117
+        ],
+        "b": [
+          52.9849,
+          -93.0517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 31,
+        "net": "AD7606_DB7",
+        "layer": 2,
+        "a": [
+          52.9849,
+          -93.0517
+        ],
+        "b": [
+          52.746658964179375,
+          -92.72034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "layer": 1,
+        "a": [
+          54.3849,
+          -93.6217
+        ],
+        "b": [
+          55.624900000000004,
+          -95.8117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "layer": 1,
+        "a": [
+          55.624900000000004,
+          -95.8117
+        ],
+        "b": [
+          55.6649,
+          -98.0517
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "layer": 17,
+        "a": [
+          55.6649,
+          -98.0517
+        ],
+        "b": [
+          55.624900000000004,
+          -95.8117
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "layer": 17,
+        "a": [
+          55.624900000000004,
+          -95.8117
+        ],
+        "b": [
+          55.5049,
+          -95.5717
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "layer": 17,
+        "a": [
+          55.5049,
+          -95.5717
+        ],
+        "b": [
+          55.286658964179374,
+          -95.26034103570662
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 35,
+        "net": "AD7606_FRSTDATA",
+        "layer": 1,
+        "a": [
+          56.9249,
+          -96.1617
+        ],
+        "b": [
+          57.826360055078474,
+          -94.52336005514047
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 36,
+        "net": "FPGA_AD7606_CS_N",
+        "layer": 1,
+        "a": [
+          56.9249,
+          -93.6217
+        ],
+        "b": [
+          56.02323994485953,
+          -95.26023994492152
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 40,
+        "net": "FPGA_AD7606_RD_N_SCLK",
+        "layer": 1,
+        "a": [
+          62.0049,
+          -93.6217
+        ],
+        "b": [
+          61.10323994485953,
+          -95.26023994492152
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 42,
+        "net": "FPGA_AD7606_WR_N",
+        "layer": 1,
+        "a": [
+          64.5449,
+          -93.6217
+        ],
+        "b": [
+          65.44665896417938,
+          -95.2603410357066
+        ],
+        "width": 0.17999999991799998
+      },
+      {
+        "pin": 46,
+        "net": "AD7606_OS1",
+        "layer": 2,
+        "a": [
+          69.6249,
+          -93.6217
+        ],
+        "b": [
+          70.52665896417938,
+          -95.2603410357066
+        ],
+        "width": 0.17999999991799998
+      }
+    ],
+    "vias": [
+      {
+        "pin": 32,
+        "net": "AD7606_DB4",
+        "center": [
+          53.1049,
+          -95.5317
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 38,
+        "net": "AD7606_BUSY",
+        "center": [
+          60.7049,
+          -96.8517
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 44,
+        "net": "AD7606_OS2",
+        "center": [
+          68.3449,
+          -95.5317
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 27,
+        "net": "AD7606_DB8",
+        "center": [
+          48.0249,
+          -94.2517
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 33,
+        "net": "AD7606_DB2",
+        "center": [
+          55.3849,
+          -92.6117
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 43,
+        "net": "FPGA_AD7606_CONVST",
+        "center": [
+          68.3449,
+          -94.2517
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 24,
+        "net": "AD7606_DB10",
+        "center": [
+          42.9449,
+          -95.5317
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 29,
+        "net": "AD7606_DB5",
+        "center": [
+          50.544900000000005,
+          -94.2917
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 30,
+        "net": "AD7606_DB6",
+        "center": [
+          50.544900000000005,
+          -95.4917
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      },
+      {
+        "pin": 34,
+        "net": "AD7606_DB3",
+        "center": [
+          55.6649,
+          -98.0517
+        ],
+        "drill": 0.3,
+        "diameter": 0.5
+      }
+    ],
+    "j3SilkNumbersPerFace": 56
+  }
+}
