@@ -1,0 +1,1041 @@
+{
+  "gerberSha256": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+  "method": "Direct ZIP FlyingProbeTesting.json readback",
+  "schematicSha256": "4ae17aacb926eb73df64e12403e680f0c71ddb3cb18957963376041c076de6c3",
+  "xdcSha256": "ee1bb1e6c79db899d6ce5548e54c03a2ff12bbdefeee895e3f853206639c90f1",
+  "allocationSha256": "5ef313e4bd119ac2cb6c9e42dfc10e57b549936d15dfc534cd75bcb306bfef6d",
+  "physicalPhotoSha256": "0dfc14a991910b3a91004ca04acbf8302a08c1718162b5b925ff8b2bf0e30f18",
+  "dxfGeometrySha256": "74a205d501ae53284006650887904ce8cb7ff6f96b30b399953ae4a5b40209ab",
+  "dxfTransform": "X=X_dxf+4, Y=Y_dxf-100 mm",
+  "orientationEvidence": "Target board photo J3 edge labels F15, F13, E14 are V2.1 odd pins 1, 3, 5. V1.9 DXF is the coordinate grid; its inner square-pin artwork differs.",
+  "xyChecks": 112,
+  "maximumPositionDeltaMM": 4.5098789352952916e-05,
+  "anchorPads": {
+    "J_J2_RISER_55": {
+      "xyMM": [
+        13.620501079999999,
+        -10.28020042
+      ],
+      "net": "GND",
+      "connectedPadCount": 84
+    },
+    "J_J2_RISER_56": {
+      "xyMM": [
+        13.620501079999999,
+        -12.820200419999999
+      ],
+      "net": "NET_1",
+      "connectedPadCount": 16
+    },
+    "J_J2_RISER_54": {
+      "xyMM": [
+        16.16050108,
+        -12.820200419999999
+      ],
+      "net": "+3V3_LOGIC",
+      "connectedPadCount": 7
+    },
+    "J_J3_RISER_55": {
+      "xyMM": [
+        82.32490012,
+        -96.16169998
+      ],
+      "net": "GND",
+      "connectedPadCount": 84
+    },
+    "J_J3_RISER_53": {
+      "xyMM": [
+        79.78490011999999,
+        -96.16169998
+      ],
+      "net": "GND",
+      "connectedPadCount": 84
+    },
+    "J_J3_RISER_56": {
+      "xyMM": [
+        82.32490012,
+        -93.62169998
+      ],
+      "net": "NET_1",
+      "connectedPadCount": 16
+    },
+    "J_J3_RISER_54": {
+      "xyMM": [
+        79.78490011999999,
+        -93.62169998
+      ],
+      "net": "NET_90",
+      "connectedPadCount": 1
+    },
+    "J_J3_RISER_1": {
+      "xyMM": [
+        13.744900119999999,
+        -96.16169998
+      ],
+      "net": "NET_61",
+      "connectedPadCount": 1
+    }
+  },
+  "j2XdcChecks": [
+    {
+      "pin": "J_J2_RISER_3",
+      "fpgaBall": "R17",
+      "rtlPort": "adc_d[0]",
+      "xyMM": [
+        79.66050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D0",
+      "connectedPads": [
+        "J_ADC1_SIG_3"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_4",
+      "fpgaBall": "J16",
+      "rtlPort": "adc_d[1]",
+      "xyMM": [
+        79.66050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D1",
+      "connectedPads": [
+        "J_ADC1_SIG_4"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_5",
+      "fpgaBall": "N15",
+      "rtlPort": "adc_d[2]",
+      "xyMM": [
+        77.12050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D2",
+      "connectedPads": [
+        "J_ADC1_SIG_5"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_6",
+      "fpgaBall": "P19",
+      "rtlPort": "adc_d[3]",
+      "xyMM": [
+        77.12050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D3",
+      "connectedPads": [
+        "J_ADC1_SIG_6"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_7",
+      "fpgaBall": "M17",
+      "rtlPort": "adc_d[4]",
+      "xyMM": [
+        74.58050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D4",
+      "connectedPads": [
+        "J_ADC1_SIG_7"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_8",
+      "fpgaBall": "P20",
+      "rtlPort": "adc_d[5]",
+      "xyMM": [
+        74.58050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D5",
+      "connectedPads": [
+        "J_ADC1_SIG_8"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_9",
+      "fpgaBall": "M16",
+      "rtlPort": "adc_d[6]",
+      "xyMM": [
+        72.04050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D6",
+      "connectedPads": [
+        "J_ADC1_SIG_9"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_10",
+      "fpgaBall": "M15",
+      "rtlPort": "adc_d[7]",
+      "xyMM": [
+        72.04050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D7",
+      "connectedPads": [
+        "J_ADC1_SIG_10"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_11",
+      "fpgaBall": "L15",
+      "rtlPort": "adc_d[8]",
+      "xyMM": [
+        69.50050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D8",
+      "connectedPads": [
+        "J_ADC1_SIG_11"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_12",
+      "fpgaBall": "L14",
+      "rtlPort": "adc_d[9]",
+      "xyMM": [
+        69.50050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D9",
+      "connectedPads": [
+        "J_ADC1_SIG_12"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_13",
+      "fpgaBall": "J17",
+      "rtlPort": "adc_d[10]",
+      "xyMM": [
+        66.96050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D10",
+      "connectedPads": [
+        "J_ADC1_SIG_13"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_14",
+      "fpgaBall": "K17",
+      "rtlPort": "adc_d[11]",
+      "xyMM": [
+        66.96050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D11",
+      "connectedPads": [
+        "J_ADC1_SIG_14"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_15",
+      "fpgaBall": "K18",
+      "rtlPort": "adc_d[12]",
+      "xyMM": [
+        64.42050108000001,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_D12",
+      "connectedPads": [
+        "J_ADC1_SIG_15"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_16",
+      "fpgaBall": "K19",
+      "rtlPort": "adc_d[13]",
+      "xyMM": [
+        64.42050108000001,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_D13",
+      "connectedPads": [
+        "J_ADC1_SIG_16"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_17",
+      "fpgaBall": "H19",
+      "rtlPort": "adc_clk",
+      "xyMM": [
+        61.88050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_28",
+      "connectedPads": [
+        "R_ADC1_CLK_SRC_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_18",
+      "fpgaBall": "J19",
+      "rtlPort": "adc_oeb_n",
+      "xyMM": [
+        61.88050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_OEB",
+      "connectedPads": [
+        "J_ADC1_SIG_1",
+        "R_ADC1_OEB_PU_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_19",
+      "fpgaBall": "F20",
+      "rtlPort": "adc_otr",
+      "xyMM": [
+        59.34050108,
+        -10.28020042
+      ],
+      "gerberNet": "ADC1_OTR",
+      "connectedPads": [
+        "J_ADC1_SIG_18"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_20",
+      "fpgaBall": "F19",
+      "rtlPort": "adc_pdn",
+      "xyMM": [
+        59.34050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "ADC1_PDN",
+      "connectedPads": [
+        "J_ADC1_SIG_17",
+        "R_ADC1_PDN_PU_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_21",
+      "fpgaBall": "K16",
+      "rtlPort": "da1_data[0]",
+      "xyMM": [
+        56.800501080000004,
+        -10.28020042
+      ],
+      "gerberNet": "NET_29",
+      "connectedPads": [
+        "R_DAC_P1_DB0_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_22",
+      "fpgaBall": "L16",
+      "rtlPort": "da1_data[1]",
+      "xyMM": [
+        56.800501080000004,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_30",
+      "connectedPads": [
+        "R_DAC_P1_DB1_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_23",
+      "fpgaBall": "L20",
+      "rtlPort": "da1_data[2]",
+      "xyMM": [
+        54.260501080000004,
+        -10.28020042
+      ],
+      "gerberNet": "NET_31",
+      "connectedPads": [
+        "R_DAC_P1_DB2_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_24",
+      "fpgaBall": "L19",
+      "rtlPort": "da1_data[3]",
+      "xyMM": [
+        54.260501080000004,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_32",
+      "connectedPads": [
+        "R_DAC_P1_DB3_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_25",
+      "fpgaBall": "T20",
+      "rtlPort": "da1_data[4]",
+      "xyMM": [
+        51.72050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_33",
+      "connectedPads": [
+        "R_DAC_P1_DB4_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_26",
+      "fpgaBall": "U20",
+      "rtlPort": "da1_data[5]",
+      "xyMM": [
+        51.72050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_34",
+      "connectedPads": [
+        "R_DAC_P1_DB5_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_27",
+      "fpgaBall": "N19",
+      "rtlPort": "da1_data[6]",
+      "xyMM": [
+        49.18050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_35",
+      "connectedPads": [
+        "R_DAC_P1_DB6_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_28",
+      "fpgaBall": "N18",
+      "rtlPort": "da1_data[7]",
+      "xyMM": [
+        49.18050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_36",
+      "connectedPads": [
+        "R_DAC_P1_DB7_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_29",
+      "fpgaBall": "M20",
+      "rtlPort": "da1_data[8]",
+      "xyMM": [
+        46.64050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_37",
+      "connectedPads": [
+        "R_DAC_P1_DB8_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_30",
+      "fpgaBall": "N20",
+      "rtlPort": "da1_data[9]",
+      "xyMM": [
+        46.64050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_38",
+      "connectedPads": [
+        "R_DAC_P1_DB9_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_31",
+      "fpgaBall": "J21",
+      "rtlPort": "da1_data[10]",
+      "xyMM": [
+        44.100501079999994,
+        -10.28020042
+      ],
+      "gerberNet": "NET_39",
+      "connectedPads": [
+        "R_DAC_P1_DB10_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_32",
+      "fpgaBall": "J20",
+      "rtlPort": "da1_data[11]",
+      "xyMM": [
+        44.100501079999994,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_40",
+      "connectedPads": [
+        "R_DAC_P1_DB11_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_33",
+      "fpgaBall": "G20",
+      "rtlPort": "da1_data[12]",
+      "xyMM": [
+        41.560501079999995,
+        -10.28020042
+      ],
+      "gerberNet": "NET_41",
+      "connectedPads": [
+        "R_DAC_P1_DB12_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_34",
+      "fpgaBall": "H20",
+      "rtlPort": "da1_data[13]",
+      "xyMM": [
+        41.560501079999995,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_42",
+      "connectedPads": [
+        "R_DAC_P1_DB13_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_35",
+      "fpgaBall": "L18",
+      "rtlPort": "da1_clk",
+      "xyMM": [
+        39.020501079999995,
+        -10.28020042
+      ],
+      "gerberNet": "NET_43",
+      "connectedPads": [
+        "R_DAC_CLK1_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_36",
+      "fpgaBall": "M18",
+      "rtlPort": "da1_wrt",
+      "xyMM": [
+        39.020501079999995,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_44",
+      "connectedPads": [
+        "R_DAC_WRT1_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_37",
+      "fpgaBall": "F21",
+      "rtlPort": "da2_data[0]",
+      "xyMM": [
+        36.480501079999996,
+        -10.28020042
+      ],
+      "gerberNet": "NET_45",
+      "connectedPads": [
+        "R_DAC_P2_DB0_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_38",
+      "fpgaBall": "F18",
+      "rtlPort": "da2_data[1]",
+      "xyMM": [
+        36.480501079999996,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_46",
+      "connectedPads": [
+        "R_DAC_P2_DB1_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_39",
+      "fpgaBall": "E17",
+      "rtlPort": "da2_data[2]",
+      "xyMM": [
+        33.94050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_47",
+      "connectedPads": [
+        "R_DAC_P2_DB2_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_40",
+      "fpgaBall": "D17",
+      "rtlPort": "da2_data[3]",
+      "xyMM": [
+        33.94050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_48",
+      "connectedPads": [
+        "R_DAC_P2_DB3_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_41",
+      "fpgaBall": "N22",
+      "rtlPort": "da2_data[4]",
+      "xyMM": [
+        31.400501079999998,
+        -10.28020042
+      ],
+      "gerberNet": "NET_49",
+      "connectedPads": [
+        "R_DAC_P2_DB4_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_42",
+      "fpgaBall": "M22",
+      "rtlPort": "da2_data[5]",
+      "xyMM": [
+        31.400501079999998,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_50",
+      "connectedPads": [
+        "R_DAC_P2_DB5_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_43",
+      "fpgaBall": "M21",
+      "rtlPort": "da2_data[6]",
+      "xyMM": [
+        28.86050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_51",
+      "connectedPads": [
+        "R_DAC_P2_DB6_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_44",
+      "fpgaBall": "L21",
+      "rtlPort": "da2_data[7]",
+      "xyMM": [
+        28.86050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_52",
+      "connectedPads": [
+        "R_DAC_P2_DB7_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_45",
+      "fpgaBall": "K22",
+      "rtlPort": "da2_data[8]",
+      "xyMM": [
+        26.32050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_53",
+      "connectedPads": [
+        "R_DAC_P2_DB8_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_46",
+      "fpgaBall": "K21",
+      "rtlPort": "da2_data[9]",
+      "xyMM": [
+        26.32050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_54",
+      "connectedPads": [
+        "R_DAC_P2_DB9_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_47",
+      "fpgaBall": "J22",
+      "rtlPort": "da2_data[10]",
+      "xyMM": [
+        23.780501079999997,
+        -10.28020042
+      ],
+      "gerberNet": "NET_55",
+      "connectedPads": [
+        "R_DAC_P2_DB10_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_48",
+      "fpgaBall": "H22",
+      "rtlPort": "da2_data[11]",
+      "xyMM": [
+        23.780501079999997,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_56",
+      "connectedPads": [
+        "R_DAC_P2_DB11_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_49",
+      "fpgaBall": "G22",
+      "rtlPort": "da2_data[12]",
+      "xyMM": [
+        21.240501079999998,
+        -10.28020042
+      ],
+      "gerberNet": "NET_57",
+      "connectedPads": [
+        "R_DAC_P2_DB12_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_50",
+      "fpgaBall": "G21",
+      "rtlPort": "da2_data[13]",
+      "xyMM": [
+        21.240501079999998,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_58",
+      "connectedPads": [
+        "R_DAC_P2_DB13_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_51",
+      "fpgaBall": "E19",
+      "rtlPort": "da2_clk",
+      "xyMM": [
+        18.70050108,
+        -10.28020042
+      ],
+      "gerberNet": "NET_59",
+      "connectedPads": [
+        "R_DAC_CLK2_1"
+      ]
+    },
+    {
+      "pin": "J_J2_RISER_52",
+      "fpgaBall": "D19",
+      "rtlPort": "da2_wrt",
+      "xyMM": [
+        18.70050108,
+        -12.820200419999999
+      ],
+      "gerberNet": "NET_60",
+      "connectedPads": [
+        "R_DAC_WRT2_1"
+      ]
+    }
+  ],
+  "j3Ad7606Checks": [
+    {
+      "pin": "J_J3_RISER_19",
+      "fpgaBall": "AB18",
+      "signal": "DB15",
+      "modulePad": "J_ADC2_DIG_37",
+      "xyMM": [
+        36.604900119999996,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_20",
+      "fpgaBall": "AA18",
+      "signal": "DB16_DB0",
+      "modulePad": "J_ADC2_DIG_38",
+      "xyMM": [
+        36.604900119999996,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_21",
+      "fpgaBall": "Y19",
+      "signal": "DB17_DB1",
+      "modulePad": "J_ADC2_DIG_39",
+      "xyMM": [
+        39.144900119999996,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_22",
+      "fpgaBall": "Y18",
+      "signal": "DB13",
+      "modulePad": "J_ADC2_DIG_34",
+      "xyMM": [
+        39.144900119999996,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_23",
+      "fpgaBall": "W20",
+      "signal": "DB14",
+      "modulePad": "J_ADC2_DIG_36",
+      "xyMM": [
+        41.684900119999995,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_24",
+      "fpgaBall": "W17",
+      "signal": "DB10",
+      "modulePad": "J_ADC2_DIG_31",
+      "xyMM": [
+        41.684900119999995,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_25",
+      "fpgaBall": "V18",
+      "signal": "DB11",
+      "modulePad": "J_ADC2_DIG_32",
+      "xyMM": [
+        44.22490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_26",
+      "fpgaBall": "V17",
+      "signal": "DB12",
+      "modulePad": "J_ADC2_DIG_33",
+      "xyMM": [
+        44.22490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_27",
+      "fpgaBall": "U18",
+      "signal": "DB8",
+      "modulePad": "J_ADC2_DIG_28",
+      "xyMM": [
+        46.76490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_28",
+      "fpgaBall": "U17",
+      "signal": "DB9",
+      "modulePad": "J_ADC2_DIG_30",
+      "xyMM": [
+        46.76490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_29",
+      "fpgaBall": "V19",
+      "signal": "DB5",
+      "modulePad": "J_ADC2_DIG_25",
+      "xyMM": [
+        49.30490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_30",
+      "fpgaBall": "T18",
+      "signal": "DB6",
+      "modulePad": "J_ADC2_DIG_26",
+      "xyMM": [
+        49.30490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_31",
+      "fpgaBall": "V20",
+      "signal": "DB7",
+      "modulePad": "J_ADC2_DIG_27",
+      "xyMM": [
+        51.84490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_32",
+      "fpgaBall": "R18",
+      "signal": "DB4",
+      "modulePad": "J_ADC2_DIG_23",
+      "xyMM": [
+        51.84490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_33",
+      "fpgaBall": "N17",
+      "signal": "DB2",
+      "modulePad": "J_ADC2_DIG_20",
+      "xyMM": [
+        54.38490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_34",
+      "fpgaBall": "P17",
+      "signal": "DB3",
+      "modulePad": "J_ADC2_DIG_21",
+      "xyMM": [
+        54.38490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_35",
+      "fpgaBall": "R16",
+      "signal": "FRSTDATA",
+      "modulePad": "J_ADC2_DIG_19",
+      "xyMM": [
+        56.92490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_36",
+      "fpgaBall": "P15",
+      "signal": "CS_N",
+      "modulePad": "J_ADC2_DIG_16",
+      "xyMM": [
+        56.92490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": 33
+    },
+    {
+      "pin": "J_J3_RISER_38",
+      "fpgaBall": "P14",
+      "signal": "BUSY",
+      "modulePad": "J_ADC2_DIG_18",
+      "xyMM": [
+        59.464900119999996,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_39",
+      "fpgaBall": "N14",
+      "signal": "RESET",
+      "modulePad": "J_ADC2_DIG_14",
+      "xyMM": [
+        62.004900119999995,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_40",
+      "fpgaBall": "N13",
+      "signal": "RD_N_SCLK",
+      "modulePad": "J_ADC2_DIG_15",
+      "xyMM": [
+        62.004900119999995,
+        -93.62169998
+      ],
+      "viaSeriesOhms": 33
+    },
+    {
+      "pin": "J_J3_RISER_41",
+      "fpgaBall": "V9",
+      "signal": "STBY",
+      "modulePad": "J_ADC2_DIG_10",
+      "xyMM": [
+        64.54490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_42",
+      "fpgaBall": "W9",
+      "signal": "WR_N",
+      "modulePad": "J_ADC2_DIG_12",
+      "xyMM": [
+        64.54490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": 33
+    },
+    {
+      "pin": "J_J3_RISER_43",
+      "fpgaBall": "Y9",
+      "signal": "CONVST",
+      "modulePad": "J_ADC2_DIG_7",
+      "xyMM": [
+        67.08490012,
+        -96.16169998
+      ],
+      "viaSeriesOhms": 33
+    },
+    {
+      "pin": "J_J3_RISER_44",
+      "fpgaBall": "V8",
+      "signal": "OS2",
+      "modulePad": "J_ADC2_DIG_8",
+      "xyMM": [
+        67.08490012,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_45",
+      "fpgaBall": "U7",
+      "signal": "OS0",
+      "modulePad": "J_ADC2_DIG_5",
+      "xyMM": [
+        69.62490011999999,
+        -96.16169998
+      ],
+      "viaSeriesOhms": null
+    },
+    {
+      "pin": "J_J3_RISER_46",
+      "fpgaBall": "AB7",
+      "signal": "OS1",
+      "modulePad": "J_ADC2_DIG_6",
+      "xyMM": [
+        69.62490011999999,
+        -93.62169998
+      ],
+      "viaSeriesOhms": null
+    }
+  ],
+  "ncJ3Pins": [
+    37,
+    54
+  ],
+  "unchangedNonJ3PinCount": 339,
+  "unchangedConnectivityPinCount": 395,
+  "copperLayers": 6,
+  "viaCount": 99,
+  "viaDrillMM": 0.3
+}

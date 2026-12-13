@@ -1,0 +1,61 @@
+{
+  "name": "R29C-556-D16-F630",
+  "kp": 3.25,
+  "ki_per_sample": 0.230010986328125,
+  "sample_rate_hz": 8333333.333333333,
+  "registers": {
+    "18": 8304,
+    "19": 10000,
+    "1A": 33600,
+    "1B": 40305,
+    "1C": 0,
+    "1D": 128,
+    "1E": 545,
+    "1F": 15851,
+    "20": 1,
+    "11": 2,
+    "2C": 0,
+    "2D": 0,
+    "2E": 1,
+    "21": 8312,
+    "50": 1000
+  },
+  "gain_source": "CH1 D16 selected at digital 2000 uW on 2026-12-13. Filtered derivative of PD1. CH2 retains the F628 PI defaults.",
+  "target_source": "CH1 Zotino 0..10 V command to 0..40 mW, after the analog standby gate. Digital target in uW.",
+  "abi": "A625",
+  "optimization_id": "F630",
+  "dac_revision": "D216",
+  "display_revision": "5031",
+  "ch1_calibration": {
+    "pulldown_ohm": 20000,
+    "zero_code": 10,
+    "full_code": 102413,
+    "origin": "Nominal F623 model only. Zotino 470 ohm, 20k shunt, ADC input 1M to 2 V. Refit on the bench."
+  },
+  "second_loop": {
+    "boot": "auto_analog",
+    "standby_code": 545,
+    "feedback": "INB",
+    "reference": "Zotino 0..10 V over the same nominal 20k load, or digital PD code. Separate PD calibration required.",
+    "calibration": "Uncalibrated CH2 uses the CH1 dark and 10 V endpoint as a provisional linear PD-code span only. Set dark_code, nominal_full_code and full_uw to measured values for a calibrated build.",
+    "dark_code": 8304,
+    "nominal_full_code": 13123,
+    "full_uw": 0,
+    "wake_mv": 80,
+    "sleep_mv": 60,
+    "pulldown_ohm": 20000,
+    "zero_code": 10,
+    "full_code": 102413,
+    "kp": 9,
+    "ki_per_sample": 0.593994140625
+  },
+  "analog_gate": {
+    "wake_mv": 80,
+    "sleep_mv": 60,
+    "note": "Both gates use absolute ADC pin voltage. Nominal unplugged 39 mV with 20k shunt. Drive 0 V for definite standby."
+  },
+  "profile": "D16",
+  "d_gain": 7.25,
+  "filter_shift": 3,
+  "uart_compatibility": "F628 dual ABI. Read 0x51 for the exact D16 image."
+}

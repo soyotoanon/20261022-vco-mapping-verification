@@ -1,0 +1,25 @@
+// Generated from boot_profile.json. The analog target is read-only.
+`define BOOT_ADC_HALF 16'd2
+`define BOOT_SETPOINT 16'd8304
+`define BOOT_BIAS 16'd10000
+`define BOOT_KP 16'd33600
+`define BOOT_KI 16'd40305
+`define CH1_SHUNT_OHM 20000
+`define CH1_LIGHT_TH 8312
+`define CH1_ZERO 10
+`define CH1_FULL 102413
+`define CH1_GAIN10_Q22 16383520
+`define CH1_GAIN1_Q25 13106816
+`define BOOT_D_CFG 11'd1000
+`define CH2_BOOT_KP 16'd35072
+`define CH2_BOOT_KI 16'd52232
+`define WAKE_CODES 839
+`define SLEEP_CODES 629
+`define CH2_WAKE 839
+`define CH2_SLEEP 629
+`define CH2_ZERO 10
+`define CH2_REF_FULL 102413
+`define CH2_GAIN_Q34 167767
+`define CH2_DARK 8304
+`define CH2_FULL 13123
+`define CH2_UW 0

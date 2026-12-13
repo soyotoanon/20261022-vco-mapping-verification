@@ -1,0 +1,86 @@
+[
+  {
+    "test": "tb_d629",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS D=0 10000 matches, D signs, delay, decay, hold, limits and setpoint kick"
+    ]
+  },
+  {
+    "test": "tb_d629_bus",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS F630 D16 auto analog, UART and digital, derivative, STOP, CH2 unchanged"
+    ]
+  },
+  {
+    "test": "tb_auto_analog",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS dual_PI_1000_updates_per_120us no_UART boot_zero boot_high CH1_839_629 CH2_839_629 dual_shunt_411_at_start_and_after_activity dark_zero PD_rail_rearm first_changed_DAC_ns=2445/2625"
+    ]
+  },
+  {
+    "test": "tb_dual",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS dual independent stop/arm raw V2 faults dark recovery idle 1 write CH1 equal cycles=1883415 ADC_edge_to_DAC_ns=100"
+    ]
+  },
+  {
+    "test": "tb_analog_setpoint_top",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS analog_setpoint_top"
+    ]
+  },
+  {
+    "test": "tb_dac_guard",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS tb_dac_guard 16384_codes both_channels register_limits_and_runtime_target"
+    ]
+  },
+  {
+    "test": "tb_sample_revision",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS tb_sample_revision checks=82"
+    ]
+  },
+  {
+    "test": "tb_f624",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS F630 dark_427 bright_14 darkness recovery startup low_power disarm OTR saturation disturbance"
+    ]
+  },
+  {
+    "test": "tb_injection_rate",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS injection 8.333 MSPS 1024 paired PI and sine codes"
+    ]
+  },
+  {
+    "test": "tb_performance_probe",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS performance_probe"
+    ]
+  },
+  {
+    "test": "tb_reg_file_equivalence",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS reg_file equivalence checks=20721"
+    ]
+  },
+  {
+    "test": "tb_pi_revision",
+    "result": "PASS",
+    "evidence": [
+      "REVISION_PASS tb_pi_revision checks=27531"
+    ]
+  }
+]

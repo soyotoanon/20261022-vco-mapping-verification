@@ -1,0 +1,106 @@
+{
+  "gerberSha256": "0ffdcb9ed4e04aea90f335d7e0db213c43518014c79e902fd6862b9c3695edb5",
+  "source": "01_第1步传PCB制板_PID转接板_6层Gerber.zip",
+  "member": "FlyingProbeTesting.json",
+  "scope": "All ADC2_AIN1/2 pads and the associated SMA ground and pull-down pads, duplicate through-hole records merged.",
+  "pins": {
+    "J_ADC2_ANA_20": {
+      "net": "ADC2_AIN2",
+      "xy_mm": [
+        111.9785,
+        -35.865
+      ]
+    },
+    "J_ADC2_ANA_24": {
+      "net": "ADC2_AIN1",
+      "xy_mm": [
+        117.0585,
+        -35.865
+      ]
+    },
+    "J_ADC2_CH1_1": {
+      "net": "ADC2_AIN1",
+      "xy_mm": [
+        4.4,
+        -11.25
+      ]
+    },
+    "J_ADC2_CH1_2": {
+      "net": "GND",
+      "xy_mm": [
+        1.86,
+        -8.71
+      ]
+    },
+    "J_ADC2_CH1_3": {
+      "net": "GND",
+      "xy_mm": [
+        1.86,
+        -13.79
+      ]
+    },
+    "J_ADC2_CH1_4": {
+      "net": "GND",
+      "xy_mm": [
+        6.94,
+        -8.71
+      ]
+    },
+    "J_ADC2_CH1_5": {
+      "net": "GND",
+      "xy_mm": [
+        6.94,
+        -13.79
+      ]
+    },
+    "J_ADC2_CH2_1": {
+      "net": "ADC2_AIN2",
+      "xy_mm": [
+        4.4,
+        -23.25
+      ]
+    },
+    "J_ADC2_CH2_2": {
+      "net": "GND",
+      "xy_mm": [
+        1.86,
+        -20.71
+      ]
+    },
+    "J_ADC2_CH2_3": {
+      "net": "GND",
+      "xy_mm": [
+        1.86,
+        -25.79
+      ]
+    },
+    "J_ADC2_CH2_4": {
+      "net": "GND",
+      "xy_mm": [
+        6.94,
+        -20.71
+      ]
+    },
+    "J_ADC2_CH2_5": {
+      "net": "GND",
+      "xy_mm": [
+        6.94,
+        -25.79
+      ]
+    },
+    "R_CH1_RPD_1": {
+      "net": "ADC2_AIN1",
+      "xy_mm": [
+        119.0,
+        -41.0
+      ]
+    },
+    "R_CH1_RPD_2": {
+      "net": "GND",
+      "xy_mm": [
+        117.0,
+        -41.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+firmware/bitstream/* -text
+raw/*.zip -text
+images/*.png -text

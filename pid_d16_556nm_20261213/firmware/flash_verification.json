@@ -1,0 +1,21 @@
+{
+  "log": [
+    "FLASH_PROGRAM_VERIFY_PASS",
+    "FLASH_BOOT_DONE=1",
+    "FLASH_BOOT_USERCODE=f630d016"
+  ],
+  "readback": {
+    "0x1": "0x1102",
+    "0x5": "0x0221",
+    "0x1a": "0x8340",
+    "0x1b": "0x9D71",
+    "0x34": "0xF628",
+    "0x44": "0x0221",
+    "0x4e": "0xF628",
+    "0x50": "0x03E8",
+    "0x51": "0xF630"
+  },
+  "analog_adc_ready": false,
+  "analog_adc_fault": true,
+  "actual_analog_setpoint_verified": false
+}
